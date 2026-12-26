@@ -1,0 +1,25 @@
+{
+  "name": "@valuationzone/india-property-open-data",
+  "version": "2026.12.1",
+  "description": "CC BY 4.0 open datasets for Indian property valuation: 36-State Stamp Duty (2026), CBDT CII Table (2001-2027 = 384), State Land Units (Bigha/Gunta/Cent/Katha), IGRS Portals & 286-City Directory.",
+  "main": "index.js",
+  "homepage": "https://valuationzone.in/open-data/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/valuationzone-ui/india-property-valuation-open-data.git"
+  },
+  "keywords": [
+    "india",
+    "stamp-duty",
+    "cii-indexation",
+    "circle-rate",
+    "jantri",
+    "ready-reckoner",
+    "land-units",
+    "property-valuation",
+    "real-estate-india",
+    "valuationzone"
+  ],
+  "author": "ValuationZone <contact@valuationzone.in> (https://valuationzone.in/)",
+  "license": "CC-BY-4.0"
+}

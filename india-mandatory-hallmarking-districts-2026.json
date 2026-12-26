@@ -1,0 +1,2409 @@
+{
+    "dataset_name": "India: districts under mandatory hallmarking of gold jewellery (2026)",
+    "publisher": "ValuationZone.in",
+    "canonical_url": "https://valuationzone.in/open-data/",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "last_updated": "2026-12-10",
+    "sources": [
+        {
+            "label": "BIS: phase-wise districts under mandatory hallmarking",
+            "url": "https://www.bis.gov.in/wp-content/uploads/2026/09/Phase-wise-coverage-of-districts-under-gold-mandatory-hallmarking.pdf"
+        },
+        {
+            "label": "Hallmarking (Fourth Amendment) Order, 2026, S.O. 5997(E)",
+            "url": "https://upstox.com/news/personal-finance/commodities/govt-amends-gold-jewellery-hallmarking-order-6-new-districts-added-check-state-wise-full-list/article-203229/"
+        }
+    ],
+    "note": "Hallmarking of Gold Jewellery and Gold Artefacts Order, 2020, as amended. In a listed district, gold jewellery and artefacts sold by a BIS-registered jeweller must carry the BIS mark, purity and a six-digit HUID.",
+    "district_count": 398,
+    "districts": [
+        {
+            "state": "Andhra Pradesh",
+            "district": "Anantapur",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Andhra Pradesh",
+            "district": "Annamayya",
+            "listed_from": "2023-09-06",
+            "listed_in": "Third phase"
+        },
+        {
+            "state": "Andhra Pradesh",
+            "district": "Dr. B. R. Ambedkar Konaseema",
+            "listed_from": "2023-09-06",
+            "listed_in": "Third phase"
+        },
+        {
+            "state": "Andhra Pradesh",
+            "district": "East Godavari",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Andhra Pradesh",
+            "district": "Eluru",
+            "listed_from": "2023-09-06",
+            "listed_in": "Third phase"
+        },
+        {
+            "state": "Andhra Pradesh",
+            "district": "Guntur",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Andhra Pradesh",
+            "district": "Kadapa",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Andhra Pradesh",
+            "district": "Kakinada",
+            "listed_from": "2023-09-06",
+            "listed_in": "Third phase"
+        },
+        {
+            "state": "Andhra Pradesh",
+            "district": "Krishna",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Andhra Pradesh",
+            "district": "Kurnool",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Andhra Pradesh",
+            "district": "NTR",
+            "listed_from": "2023-09-06",
+            "listed_in": "Third phase"
+        },
+        {
+            "state": "Andhra Pradesh",
+            "district": "Nandyal",
+            "listed_from": "2023-09-06",
+            "listed_in": "Third phase"
+        },
+        {
+            "state": "Andhra Pradesh",
+            "district": "Nellore",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Andhra Pradesh",
+            "district": "Palnadu",
+            "listed_from": "2024-11-05",
+            "listed_in": "Fourth phase"
+        },
+        {
+            "state": "Andhra Pradesh",
+            "district": "Prakasam",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Andhra Pradesh",
+            "district": "Srikakulam",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Andhra Pradesh",
+            "district": "Visakhapatnam",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Andhra Pradesh",
+            "district": "Vizianagaram",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Andhra Pradesh",
+            "district": "West Godavari",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Assam",
+            "district": "Barpeta",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Assam",
+            "district": "Bongaigaon",
+            "listed_from": "2022-04-04",
+            "listed_in": "Second phase"
+        },
+        {
+            "state": "Assam",
+            "district": "Cachar",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Assam",
+            "district": "Dhubri",
+            "listed_from": "2025-07-31",
+            "listed_in": "Fifth phase"
+        },
+        {
+            "state": "Assam",
+            "district": "Jorhat",
+            "listed_from": "2022-04-04",
+            "listed_in": "Second phase"
+        },
+        {
+            "state": "Assam",
+            "district": "Kamrup Metro",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Assam",
+            "district": "Kokrajhar",
+            "listed_from": "2026-04-28",
+            "listed_in": "Seventh phase"
+        },
+        {
+            "state": "Assam",
+            "district": "Lakhimpur",
+            "listed_from": "2026-04-28",
+            "listed_in": "Seventh phase"
+        },
+        {
+            "state": "Assam",
+            "district": "Nagaon",
+            "listed_from": "2023-09-06",
+            "listed_in": "Third phase"
+        },
+        {
+            "state": "Assam",
+            "district": "Sivasagar",
+            "listed_from": "2023-09-06",
+            "listed_in": "Third phase"
+        },
+        {
+            "state": "Assam",
+            "district": "Sonitpur",
+            "listed_from": "2025-07-31",
+            "listed_in": "Fifth phase"
+        },
+        {
+            "state": "Assam",
+            "district": "Tinsukia",
+            "listed_from": "2022-04-04",
+            "listed_in": "Second phase"
+        },
+        {
+            "state": "Bihar",
+            "district": "Begusarai",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Bihar",
+            "district": "Bhagalpur",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Bihar",
+            "district": "Bhojpur",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Bihar",
+            "district": "Buxar",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Bihar",
+            "district": "Darbhanga",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Bihar",
+            "district": "East Champaran",
+            "listed_from": "2023-09-06",
+            "listed_in": "Third phase"
+        },
+        {
+            "state": "Bihar",
+            "district": "Gaya",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Bihar",
+            "district": "Katihar",
+            "listed_from": "2026-03-02",
+            "listed_in": "Sixth phase"
+        },
+        {
+            "state": "Bihar",
+            "district": "Khagaria",
+            "listed_from": "2023-09-06",
+            "listed_in": "Third phase"
+        },
+        {
+            "state": "Bihar",
+            "district": "Kishanganj",
+            "listed_from": "2023-09-06",
+            "listed_in": "Third phase"
+        },
+        {
+            "state": "Bihar",
+            "district": "Madhepura",
+            "listed_from": "2023-09-06",
+            "listed_in": "Third phase"
+        },
+        {
+            "state": "Bihar",
+            "district": "Madhubani",
+            "listed_from": "2023-09-06",
+            "listed_in": "Third phase"
+        },
+        {
+            "state": "Bihar",
+            "district": "Munger",
+            "listed_from": "2022-04-04",
+            "listed_in": "Second phase"
+        },
+        {
+            "state": "Bihar",
+            "district": "Muzaffarpur",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Bihar",
+            "district": "Nalanda",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Bihar",
+            "district": "Nawada",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Bihar",
+            "district": "Patna",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Bihar",
+            "district": "Purnea",
+            "listed_from": "2023-09-06",
+            "listed_in": "Third phase"
+        },
+        {
+            "state": "Bihar",
+            "district": "Rohtas",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Bihar",
+            "district": "Saharsa",
+            "listed_from": "2023-09-06",
+            "listed_in": "Third phase"
+        },
+        {
+            "state": "Bihar",
+            "district": "Samastipur",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Bihar",
+            "district": "Saran",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Bihar",
+            "district": "Sitamarhi",
+            "listed_from": "2022-04-04",
+            "listed_in": "Second phase"
+        },
+        {
+            "state": "Bihar",
+            "district": "Siwan",
+            "listed_from": "2023-09-06",
+            "listed_in": "Third phase"
+        },
+        {
+            "state": "Bihar",
+            "district": "Vaishali",
+            "listed_from": "2024-11-05",
+            "listed_in": "Fourth phase"
+        },
+        {
+            "state": "Bihar",
+            "district": "West Champaran",
+            "listed_from": "2026-11-03",
+            "listed_in": "Hallmarking (Fourth Amendment) Order, 2026, S.O. 5997(E)"
+        },
+        {
+            "state": "Chandigarh",
+            "district": "Chandigarh",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Chhattisgarh",
+            "district": "Bilaspur",
+            "listed_from": "2022-04-04",
+            "listed_in": "Second phase"
+        },
+        {
+            "state": "Chhattisgarh",
+            "district": "Durg",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Chhattisgarh",
+            "district": "Raipur",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Chhattisgarh",
+            "district": "Rajnandgaon",
+            "listed_from": "2022-04-04",
+            "listed_in": "Second phase"
+        },
+        {
+            "state": "Chhattisgarh",
+            "district": "Surguja",
+            "listed_from": "2025-07-31",
+            "listed_in": "Fifth phase"
+        },
+        {
+            "state": "Delhi",
+            "district": "Central Delhi",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Delhi",
+            "district": "East Delhi",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Delhi",
+            "district": "New Delhi",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Delhi",
+            "district": "North Delhi",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Delhi",
+            "district": "North West Delhi",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Delhi",
+            "district": "South Delhi",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Delhi",
+            "district": "South East Delhi",
+            "listed_from": "2022-04-04",
+            "listed_in": "Second phase"
+        },
+        {
+            "state": "Delhi",
+            "district": "South West Delhi",
+            "listed_from": "2026-11-03",
+            "listed_in": "Hallmarking (Fourth Amendment) Order, 2026, S.O. 5997(E)"
+        },
+        {
+            "state": "Delhi",
+            "district": "West Delhi",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Goa",
+            "district": "North Goa",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Goa",
+            "district": "South Goa",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Gujarat",
+            "district": "Ahmedabad",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Gujarat",
+            "district": "Amreli",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Gujarat",
+            "district": "Anand",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Gujarat",
+            "district": "Banaskantha",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Gujarat",
+            "district": "Bharuch",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Gujarat",
+            "district": "Bhavnagar",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Gujarat",
+            "district": "Botad",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Gujarat",
+            "district": "Devbhoomi Dwarka",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Gujarat",
+            "district": "Gir Somnath",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Gujarat",
+            "district": "Jamnagar",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Gujarat",
+            "district": "Junagadh",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Gujarat",
+            "district": "Kheda",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Gujarat",
+            "district": "Kutch",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Gujarat",
+            "district": "Mehsana",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Gujarat",
+            "district": "Morbi",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Gujarat",
+            "district": "Navsari",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Gujarat",
+            "district": "Panchmahal",
+            "listed_from": "2026-11-03",
+            "listed_in": "Hallmarking (Fourth Amendment) Order, 2026, S.O. 5997(E)"
+        },
+        {
+            "state": "Gujarat",
+            "district": "Patan",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Gujarat",
+            "district": "Porbandar",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Gujarat",
+            "district": "Rajkot",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Gujarat",
+            "district": "Sabarkantha",
+            "listed_from": "2023-09-06",
+            "listed_in": "Third phase"
+        },
+        {
+            "state": "Gujarat",
+            "district": "Surat",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Gujarat",
+            "district": "Surendranagar",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Gujarat",
+            "district": "Tapi",
+            "listed_from": "2023-09-06",
+            "listed_in": "Third phase"
+        },
+        {
+            "state": "Gujarat",
+            "district": "Vadodara",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Gujarat",
+            "district": "Valsad",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Haryana",
+            "district": "Ambala",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Haryana",
+            "district": "Bhiwani",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Haryana",
+            "district": "Charkhi Dadri",
+            "listed_from": "2023-09-06",
+            "listed_in": "Third phase"
+        },
+        {
+            "state": "Haryana",
+            "district": "Faridabad",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Haryana",
+            "district": "Fatehabad",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Haryana",
+            "district": "Gurgaon",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Haryana",
+            "district": "Hissar",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Haryana",
+            "district": "Jhajjar",
+            "listed_from": "2024-11-05",
+            "listed_in": "Fourth phase"
+        },
+        {
+            "state": "Haryana",
+            "district": "Jind",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Haryana",
+            "district": "Kaithal",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Haryana",
+            "district": "Karnal",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Haryana",
+            "district": "Kurukshetra",
+            "listed_from": "2023-09-06",
+            "listed_in": "Third phase"
+        },
+        {
+            "state": "Haryana",
+            "district": "Mahendragarh",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Haryana",
+            "district": "Palwal",
+            "listed_from": "2023-09-06",
+            "listed_in": "Third phase"
+        },
+        {
+            "state": "Haryana",
+            "district": "Panchkula",
+            "listed_from": "2025-07-31",
+            "listed_in": "Fifth phase"
+        },
+        {
+            "state": "Haryana",
+            "district": "Panipat",
+            "listed_from": "2026-08-03",
+            "listed_in": "Eighth phase"
+        },
+        {
+            "state": "Haryana",
+            "district": "Rewari",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Haryana",
+            "district": "Rohatak",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Haryana",
+            "district": "Sirsa",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Haryana",
+            "district": "Sonipat",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Haryana",
+            "district": "Yamuna Nagar",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Himachal Pradesh",
+            "district": "Bilaspur",
+            "listed_from": "2024-11-05",
+            "listed_in": "Fourth phase"
+        },
+        {
+            "state": "Himachal Pradesh",
+            "district": "Hamirpur",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Himachal Pradesh",
+            "district": "Kangra",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Himachal Pradesh",
+            "district": "Mandi",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Jammu and Kashmir",
+            "district": "Jammu",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Jammu and Kashmir",
+            "district": "Kathua",
+            "listed_from": "2023-09-06",
+            "listed_in": "Third phase"
+        },
+        {
+            "state": "Jammu and Kashmir",
+            "district": "Samba",
+            "listed_from": "2023-09-06",
+            "listed_in": "Third phase"
+        },
+        {
+            "state": "Jammu and Kashmir",
+            "district": "Srinagar",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Jammu and Kashmir",
+            "district": "Udhampur",
+            "listed_from": "2023-09-06",
+            "listed_in": "Third phase"
+        },
+        {
+            "state": "Jharkhand",
+            "district": "Bokaro",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Jharkhand",
+            "district": "Deoghar",
+            "listed_from": "2023-09-06",
+            "listed_in": "Third phase"
+        },
+        {
+            "state": "Jharkhand",
+            "district": "Dhanbad",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Jharkhand",
+            "district": "East Singhbhum",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Jharkhand",
+            "district": "Garhwa",
+            "listed_from": "2023-09-06",
+            "listed_in": "Third phase"
+        },
+        {
+            "state": "Jharkhand",
+            "district": "Ramgarh",
+            "listed_from": "2025-07-31",
+            "listed_in": "Fifth phase"
+        },
+        {
+            "state": "Jharkhand",
+            "district": "Ranchi",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Karnataka",
+            "district": "Bagalkot",
+            "listed_from": "2023-09-06",
+            "listed_in": "Third phase"
+        },
+        {
+            "state": "Karnataka",
+            "district": "Belgaum",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Karnataka",
+            "district": "Bellary",
+            "listed_from": "2023-09-06",
+            "listed_in": "Third phase"
+        },
+        {
+            "state": "Karnataka",
+            "district": "Bengaluru Urban",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Karnataka",
+            "district": "Chikkamagaluru",
+            "listed_from": "2023-09-06",
+            "listed_in": "Third phase"
+        },
+        {
+            "state": "Karnataka",
+            "district": "Dakshina Kannada",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Karnataka",
+            "district": "Davanagere",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Karnataka",
+            "district": "Dharwad",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Karnataka",
+            "district": "Gadag",
+            "listed_from": "2022-04-04",
+            "listed_in": "Second phase"
+        },
+        {
+            "state": "Karnataka",
+            "district": "Gulbarga",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Karnataka",
+            "district": "Hassan",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Karnataka",
+            "district": "Kolar",
+            "listed_from": "2022-04-04",
+            "listed_in": "Second phase"
+        },
+        {
+            "state": "Karnataka",
+            "district": "Mandya",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Karnataka",
+            "district": "Mysore",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Karnataka",
+            "district": "Raichur",
+            "listed_from": "2022-04-04",
+            "listed_in": "Second phase"
+        },
+        {
+            "state": "Karnataka",
+            "district": "Shimoga",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Karnataka",
+            "district": "Tumkur",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Karnataka",
+            "district": "Udupi",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Karnataka",
+            "district": "Uttara Kannada",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Karnataka",
+            "district": "Vijayapura",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Kerala",
+            "district": "Alappuzha",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Kerala",
+            "district": "Ernakulam",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Kerala",
+            "district": "Idukki",
+            "listed_from": "2024-11-05",
+            "listed_in": "Fourth phase"
+        },
+        {
+            "state": "Kerala",
+            "district": "Kannur",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Kerala",
+            "district": "Kasaragod",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Kerala",
+            "district": "Kollam",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Kerala",
+            "district": "Kottayam",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Kerala",
+            "district": "Kozhikode",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Kerala",
+            "district": "Malappuram",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Kerala",
+            "district": "Palakkad",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Kerala",
+            "district": "Pathanamthitta",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Kerala",
+            "district": "Thiruvananthapuram",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Kerala",
+            "district": "Thrissur",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Kerala",
+            "district": "Wayanad",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Madhya Pradesh",
+            "district": "Balaghat",
+            "listed_from": "2022-04-04",
+            "listed_in": "Second phase"
+        },
+        {
+            "state": "Madhya Pradesh",
+            "district": "Bhind",
+            "listed_from": "2026-08-03",
+            "listed_in": "Eighth phase"
+        },
+        {
+            "state": "Madhya Pradesh",
+            "district": "Bhopal",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Madhya Pradesh",
+            "district": "Chhatarpur",
+            "listed_from": "2022-04-04",
+            "listed_in": "Second phase"
+        },
+        {
+            "state": "Madhya Pradesh",
+            "district": "Chhindwara",
+            "listed_from": "2023-09-06",
+            "listed_in": "Third phase"
+        },
+        {
+            "state": "Madhya Pradesh",
+            "district": "Dewas",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Madhya Pradesh",
+            "district": "Gwalior",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Madhya Pradesh",
+            "district": "Indore",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Madhya Pradesh",
+            "district": "Jabalpur",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Madhya Pradesh",
+            "district": "Katni",
+            "listed_from": "2023-09-06",
+            "listed_in": "Third phase"
+        },
+        {
+            "state": "Madhya Pradesh",
+            "district": "Khandwa",
+            "listed_from": "2026-04-28",
+            "listed_in": "Seventh phase"
+        },
+        {
+            "state": "Madhya Pradesh",
+            "district": "Morena",
+            "listed_from": "2022-04-04",
+            "listed_in": "Second phase"
+        },
+        {
+            "state": "Madhya Pradesh",
+            "district": "Neemuch",
+            "listed_from": "2026-03-02",
+            "listed_in": "Sixth phase"
+        },
+        {
+            "state": "Madhya Pradesh",
+            "district": "Ratlam",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Madhya Pradesh",
+            "district": "Rewa",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Madhya Pradesh",
+            "district": "Sagar",
+            "listed_from": "2025-07-31",
+            "listed_in": "Fifth phase"
+        },
+        {
+            "state": "Madhya Pradesh",
+            "district": "Satna",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Madhya Pradesh",
+            "district": "Ujjain",
+            "listed_from": "2022-04-04",
+            "listed_in": "Second phase"
+        },
+        {
+            "state": "Madhya Pradesh",
+            "district": "Vidisha",
+            "listed_from": "2026-08-03",
+            "listed_in": "Eighth phase"
+        },
+        {
+            "state": "Maharashtra",
+            "district": "Ahmednagar",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Maharashtra",
+            "district": "Akola",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Maharashtra",
+            "district": "Amravati",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Maharashtra",
+            "district": "Aurangabad",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Maharashtra",
+            "district": "Beed",
+            "listed_from": "2026-03-02",
+            "listed_in": "Sixth phase"
+        },
+        {
+            "state": "Maharashtra",
+            "district": "Bhandara",
+            "listed_from": "2026-08-03",
+            "listed_in": "Eighth phase"
+        },
+        {
+            "state": "Maharashtra",
+            "district": "Chandrapur",
+            "listed_from": "2023-09-06",
+            "listed_in": "Third phase"
+        },
+        {
+            "state": "Maharashtra",
+            "district": "Dhule",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Maharashtra",
+            "district": "Jalgaon",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Maharashtra",
+            "district": "Jalna",
+            "listed_from": "2023-09-06",
+            "listed_in": "Third phase"
+        },
+        {
+            "state": "Maharashtra",
+            "district": "Kolhapur",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Maharashtra",
+            "district": "Latur",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Maharashtra",
+            "district": "Mumbai City",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Maharashtra",
+            "district": "Mumbai Suburban",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Maharashtra",
+            "district": "Nagpur",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Maharashtra",
+            "district": "Nanded",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Maharashtra",
+            "district": "Nandurbar",
+            "listed_from": "2023-09-06",
+            "listed_in": "Third phase"
+        },
+        {
+            "state": "Maharashtra",
+            "district": "Nashik",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Maharashtra",
+            "district": "Palghar",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Maharashtra",
+            "district": "Parbhani",
+            "listed_from": "2023-09-06",
+            "listed_in": "Third phase"
+        },
+        {
+            "state": "Maharashtra",
+            "district": "Pune",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Maharashtra",
+            "district": "Raigad",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Maharashtra",
+            "district": "Ratnagiri",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Maharashtra",
+            "district": "Sangli",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Maharashtra",
+            "district": "Satara",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Maharashtra",
+            "district": "Sindhudurg",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Maharashtra",
+            "district": "Solapur",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Maharashtra",
+            "district": "Thane",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Maharashtra",
+            "district": "Wardha",
+            "listed_from": "2022-04-04",
+            "listed_in": "Second phase"
+        },
+        {
+            "state": "Maharashtra",
+            "district": "Yavatmal",
+            "listed_from": "2023-09-06",
+            "listed_in": "Third phase"
+        },
+        {
+            "state": "Odisha",
+            "district": "Angul",
+            "listed_from": "2026-08-03",
+            "listed_in": "Eighth phase"
+        },
+        {
+            "state": "Odisha",
+            "district": "Balasore",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Odisha",
+            "district": "Bhadrak",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Odisha",
+            "district": "Cuttack",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Odisha",
+            "district": "Ganjam",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Odisha",
+            "district": "Jajpur",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Odisha",
+            "district": "Khordha",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Odisha",
+            "district": "Mayurbhanj",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Odisha",
+            "district": "Nayagarh",
+            "listed_from": "2024-11-05",
+            "listed_in": "Fourth phase"
+        },
+        {
+            "state": "Odisha",
+            "district": "Puri",
+            "listed_from": "2022-04-04",
+            "listed_in": "Second phase"
+        },
+        {
+            "state": "Odisha",
+            "district": "Sambalpur",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Odisha",
+            "district": "Sundargarh",
+            "listed_from": "2024-11-05",
+            "listed_in": "Fourth phase"
+        },
+        {
+            "state": "Puducherry",
+            "district": "Karaikal",
+            "listed_from": "2024-11-05",
+            "listed_in": "Fourth phase"
+        },
+        {
+            "state": "Puducherry",
+            "district": "Puducherry",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Punjab",
+            "district": "Amritsar",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Punjab",
+            "district": "Barnala",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Punjab",
+            "district": "Bathinda",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Punjab",
+            "district": "Fatehgarh Sahib",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Punjab",
+            "district": "Fazilka",
+            "listed_from": "2023-09-06",
+            "listed_in": "Third phase"
+        },
+        {
+            "state": "Punjab",
+            "district": "Ferozepur",
+            "listed_from": "2022-04-04",
+            "listed_in": "Second phase"
+        },
+        {
+            "state": "Punjab",
+            "district": "Gurdaspur",
+            "listed_from": "2022-04-04",
+            "listed_in": "Second phase"
+        },
+        {
+            "state": "Punjab",
+            "district": "Hoshiarpur",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Punjab",
+            "district": "Jalandhar",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Punjab",
+            "district": "Kapurthala",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Punjab",
+            "district": "Ludhiana",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Punjab",
+            "district": "Malerkotla",
+            "listed_from": "2023-09-06",
+            "listed_in": "Third phase"
+        },
+        {
+            "state": "Punjab",
+            "district": "Mansa",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Punjab",
+            "district": "Moga",
+            "listed_from": "2023-09-06",
+            "listed_in": "Third phase"
+        },
+        {
+            "state": "Punjab",
+            "district": "Pathankot",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Punjab",
+            "district": "Patiala",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Punjab",
+            "district": "Rupnagar",
+            "listed_from": "2026-03-02",
+            "listed_in": "Sixth phase"
+        },
+        {
+            "state": "Punjab",
+            "district": "Sangrur",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Punjab",
+            "district": "Shaheed Bhagat Singh Nagar",
+            "listed_from": "2022-04-04",
+            "listed_in": "Second phase"
+        },
+        {
+            "state": "Punjab",
+            "district": "Sri Muktsar Sahib",
+            "listed_from": "2022-04-04",
+            "listed_in": "Second phase"
+        },
+        {
+            "state": "Rajasthan",
+            "district": "Ajmer",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Rajasthan",
+            "district": "Alwar",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Rajasthan",
+            "district": "Banswara",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Rajasthan",
+            "district": "Barmer",
+            "listed_from": "2024-11-05",
+            "listed_in": "Fourth phase"
+        },
+        {
+            "state": "Rajasthan",
+            "district": "Beawar",
+            "listed_from": "2026-03-02",
+            "listed_in": "Sixth phase"
+        },
+        {
+            "state": "Rajasthan",
+            "district": "Bharatpur",
+            "listed_from": "2024-11-05",
+            "listed_in": "Fourth phase"
+        },
+        {
+            "state": "Rajasthan",
+            "district": "Bhilwara",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Rajasthan",
+            "district": "Bikaner",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Rajasthan",
+            "district": "Bundi",
+            "listed_from": "2024-11-05",
+            "listed_in": "Fourth phase"
+        },
+        {
+            "state": "Rajasthan",
+            "district": "Churu",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Rajasthan",
+            "district": "Dungarpur",
+            "listed_from": "2024-11-05",
+            "listed_in": "Fourth phase"
+        },
+        {
+            "state": "Rajasthan",
+            "district": "Hanumangarh",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Rajasthan",
+            "district": "Jaipur",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Rajasthan",
+            "district": "Jhunjhunu",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Rajasthan",
+            "district": "Jodhpur",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Rajasthan",
+            "district": "Karauli",
+            "listed_from": "2025-07-31",
+            "listed_in": "Fifth phase"
+        },
+        {
+            "state": "Rajasthan",
+            "district": "Kota",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Rajasthan",
+            "district": "Kotputli-Behror",
+            "listed_from": "2026-04-28",
+            "listed_in": "Seventh phase"
+        },
+        {
+            "state": "Rajasthan",
+            "district": "Nagaur",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Rajasthan",
+            "district": "Pali",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Rajasthan",
+            "district": "Sawai Madhopur",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Rajasthan",
+            "district": "Sikar",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Rajasthan",
+            "district": "Sirohi",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Rajasthan",
+            "district": "Sriganganagar",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Rajasthan",
+            "district": "Udaipur",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Tamil Nadu",
+            "district": "Chengalpattu",
+            "listed_from": "2025-07-31",
+            "listed_in": "Fifth phase"
+        },
+        {
+            "state": "Tamil Nadu",
+            "district": "Chennai",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Tamil Nadu",
+            "district": "Coimbatore",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Tamil Nadu",
+            "district": "Cuddalore",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Tamil Nadu",
+            "district": "Dharmapuri",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Tamil Nadu",
+            "district": "Dindigul",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Tamil Nadu",
+            "district": "Erode",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Tamil Nadu",
+            "district": "Kallakurichi",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Tamil Nadu",
+            "district": "Kancheepuram",
+            "listed_from": "2026-04-28",
+            "listed_in": "Seventh phase"
+        },
+        {
+            "state": "Tamil Nadu",
+            "district": "Kanyakumari",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Tamil Nadu",
+            "district": "Karur",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Tamil Nadu",
+            "district": "Krishnagiri",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Tamil Nadu",
+            "district": "Madurai",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Tamil Nadu",
+            "district": "Mayiladuthurai",
+            "listed_from": "2024-11-05",
+            "listed_in": "Fourth phase"
+        },
+        {
+            "state": "Tamil Nadu",
+            "district": "Nagapattinam",
+            "listed_from": "2023-09-06",
+            "listed_in": "Third phase"
+        },
+        {
+            "state": "Tamil Nadu",
+            "district": "Namakkal",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Tamil Nadu",
+            "district": "Pudukkottai",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Tamil Nadu",
+            "district": "Ramanathapuram",
+            "listed_from": "2022-04-04",
+            "listed_in": "Second phase"
+        },
+        {
+            "state": "Tamil Nadu",
+            "district": "Salem",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Tamil Nadu",
+            "district": "Sivagangai",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Tamil Nadu",
+            "district": "Tenkasi",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Tamil Nadu",
+            "district": "Thanjavur",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Tamil Nadu",
+            "district": "Theni",
+            "listed_from": "2022-04-04",
+            "listed_in": "Second phase"
+        },
+        {
+            "state": "Tamil Nadu",
+            "district": "Thoothukudi",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Tamil Nadu",
+            "district": "Tiruchirappalli",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Tamil Nadu",
+            "district": "Tirunelveli",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Tamil Nadu",
+            "district": "Tirupathur",
+            "listed_from": "2023-09-06",
+            "listed_in": "Third phase"
+        },
+        {
+            "state": "Tamil Nadu",
+            "district": "Tirupur",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Tamil Nadu",
+            "district": "Tiruvannamalai",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Tamil Nadu",
+            "district": "Tiruvarur",
+            "listed_from": "2023-09-06",
+            "listed_in": "Third phase"
+        },
+        {
+            "state": "Tamil Nadu",
+            "district": "Vellore",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Tamil Nadu",
+            "district": "Viluppuram",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Telangana",
+            "district": "Bhadradri Kothagudem",
+            "listed_from": "2025-07-31",
+            "listed_in": "Fifth phase"
+        },
+        {
+            "state": "Telangana",
+            "district": "Hyderabad",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Telangana",
+            "district": "Karimnagar",
+            "listed_from": "2023-09-06",
+            "listed_in": "Third phase"
+        },
+        {
+            "state": "Telangana",
+            "district": "Khammam",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Telangana",
+            "district": "Mahbubnagar",
+            "listed_from": "2023-09-06",
+            "listed_in": "Third phase"
+        },
+        {
+            "state": "Telangana",
+            "district": "Mancherial",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Telangana",
+            "district": "Medchal-Malkajgiri",
+            "listed_from": "2023-09-06",
+            "listed_in": "Third phase"
+        },
+        {
+            "state": "Telangana",
+            "district": "Nalgonda",
+            "listed_from": "2022-04-04",
+            "listed_in": "Second phase"
+        },
+        {
+            "state": "Telangana",
+            "district": "Nizamabad",
+            "listed_from": "2023-09-06",
+            "listed_in": "Third phase"
+        },
+        {
+            "state": "Telangana",
+            "district": "Peddapalli",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Telangana",
+            "district": "Rangareddy",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Telangana",
+            "district": "Warangal (Rural)",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Telangana",
+            "district": "Warangal (Urban)",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Tripura",
+            "district": "Gomati",
+            "listed_from": "2026-03-02",
+            "listed_in": "Sixth phase"
+        },
+        {
+            "state": "Tripura",
+            "district": "North Tripura",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Tripura",
+            "district": "West Tripura",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Uttar Pradesh",
+            "district": "Agra",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Uttar Pradesh",
+            "district": "Allahabad",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Uttar Pradesh",
+            "district": "Ambedkar Nagar",
+            "listed_from": "2023-09-06",
+            "listed_in": "Third phase"
+        },
+        {
+            "state": "Uttar Pradesh",
+            "district": "Auraiya",
+            "listed_from": "2022-04-04",
+            "listed_in": "Second phase"
+        },
+        {
+            "state": "Uttar Pradesh",
+            "district": "Azamgarh",
+            "listed_from": "2022-04-04",
+            "listed_in": "Second phase"
+        },
+        {
+            "state": "Uttar Pradesh",
+            "district": "Ballia",
+            "listed_from": "2022-04-04",
+            "listed_in": "Second phase"
+        },
+        {
+            "state": "Uttar Pradesh",
+            "district": "Banda",
+            "listed_from": "2026-03-02",
+            "listed_in": "Sixth phase"
+        },
+        {
+            "state": "Uttar Pradesh",
+            "district": "Barabanki",
+            "listed_from": "2022-04-04",
+            "listed_in": "Second phase"
+        },
+        {
+            "state": "Uttar Pradesh",
+            "district": "Bareilly",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Uttar Pradesh",
+            "district": "Basti",
+            "listed_from": "2023-09-06",
+            "listed_in": "Third phase"
+        },
+        {
+            "state": "Uttar Pradesh",
+            "district": "Bhadohi",
+            "listed_from": "2022-04-04",
+            "listed_in": "Second phase"
+        },
+        {
+            "state": "Uttar Pradesh",
+            "district": "Bijnor",
+            "listed_from": "2025-07-31",
+            "listed_in": "Fifth phase"
+        },
+        {
+            "state": "Uttar Pradesh",
+            "district": "Budaun",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Uttar Pradesh",
+            "district": "Bulandshahr",
+            "listed_from": "2026-11-03",
+            "listed_in": "Hallmarking (Fourth Amendment) Order, 2026, S.O. 5997(E)"
+        },
+        {
+            "state": "Uttar Pradesh",
+            "district": "Deoria",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Uttar Pradesh",
+            "district": "Etawah",
+            "listed_from": "2023-09-06",
+            "listed_in": "Third phase"
+        },
+        {
+            "state": "Uttar Pradesh",
+            "district": "Faizabad",
+            "listed_from": "2023-09-06",
+            "listed_in": "Third phase"
+        },
+        {
+            "state": "Uttar Pradesh",
+            "district": "Farrukhabad",
+            "listed_from": "2024-11-05",
+            "listed_in": "Fourth phase"
+        },
+        {
+            "state": "Uttar Pradesh",
+            "district": "GautamBudh Nagar",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Uttar Pradesh",
+            "district": "Ghaziabad",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Uttar Pradesh",
+            "district": "Ghazipur",
+            "listed_from": "2024-11-05",
+            "listed_in": "Fourth phase"
+        },
+        {
+            "state": "Uttar Pradesh",
+            "district": "Gorakhpur",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Uttar Pradesh",
+            "district": "Jaunpur",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Uttar Pradesh",
+            "district": "Jhansi",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Uttar Pradesh",
+            "district": "Kanpur Nagar",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Uttar Pradesh",
+            "district": "Lakhimpur Kheri",
+            "listed_from": "2024-11-05",
+            "listed_in": "Fourth phase"
+        },
+        {
+            "state": "Uttar Pradesh",
+            "district": "Lucknow",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Uttar Pradesh",
+            "district": "Mainpuri",
+            "listed_from": "2025-07-31",
+            "listed_in": "Fifth phase"
+        },
+        {
+            "state": "Uttar Pradesh",
+            "district": "Mathura",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Uttar Pradesh",
+            "district": "Mau",
+            "listed_from": "2025-07-31",
+            "listed_in": "Fifth phase"
+        },
+        {
+            "state": "Uttar Pradesh",
+            "district": "Meerut",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Uttar Pradesh",
+            "district": "Mirzapur",
+            "listed_from": "2022-04-04",
+            "listed_in": "Second phase"
+        },
+        {
+            "state": "Uttar Pradesh",
+            "district": "Moradabad",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Uttar Pradesh",
+            "district": "Muzaffarnagar",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Uttar Pradesh",
+            "district": "Pratapgarh",
+            "listed_from": "2022-04-04",
+            "listed_in": "Second phase"
+        },
+        {
+            "state": "Uttar Pradesh",
+            "district": "Raebareli",
+            "listed_from": "2023-09-06",
+            "listed_in": "Third phase"
+        },
+        {
+            "state": "Uttar Pradesh",
+            "district": "Rampur",
+            "listed_from": "2024-11-05",
+            "listed_in": "Fourth phase"
+        },
+        {
+            "state": "Uttar Pradesh",
+            "district": "Saharanpur",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Uttar Pradesh",
+            "district": "Sant Kabir Nagar",
+            "listed_from": "2026-11-03",
+            "listed_in": "Hallmarking (Fourth Amendment) Order, 2026, S.O. 5997(E)"
+        },
+        {
+            "state": "Uttar Pradesh",
+            "district": "Shahjahanpur",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Uttar Pradesh",
+            "district": "Varanasi",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Uttarakhand",
+            "district": "Almora",
+            "listed_from": "2024-11-05",
+            "listed_in": "Fourth phase"
+        },
+        {
+            "state": "Uttarakhand",
+            "district": "Dehradun",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Uttarakhand",
+            "district": "Haridwar",
+            "listed_from": "2023-09-06",
+            "listed_in": "Third phase"
+        },
+        {
+            "state": "Uttarakhand",
+            "district": "Nainital",
+            "listed_from": "2023-09-06",
+            "listed_in": "Third phase"
+        },
+        {
+            "state": "Uttarakhand",
+            "district": "Pauri Garhwal",
+            "listed_from": "2022-04-04",
+            "listed_in": "Second phase"
+        },
+        {
+            "state": "Uttarakhand",
+            "district": "Pithoragarh",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "Uttarakhand",
+            "district": "Rudraprayag",
+            "listed_from": "2026-11-03",
+            "listed_in": "Hallmarking (Fourth Amendment) Order, 2026, S.O. 5997(E)"
+        },
+        {
+            "state": "Uttarakhand",
+            "district": "Udham Singh Nagar",
+            "listed_from": "2026-08-03",
+            "listed_in": "Eighth phase"
+        },
+        {
+            "state": "West Bengal",
+            "district": "Alipurduar",
+            "listed_from": "2023-09-06",
+            "listed_in": "Third phase"
+        },
+        {
+            "state": "West Bengal",
+            "district": "Bankura",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "West Bengal",
+            "district": "Birbhum",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "West Bengal",
+            "district": "Dakshin Dinajpur",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "West Bengal",
+            "district": "Darjeeling",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "West Bengal",
+            "district": "Hooghly",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "West Bengal",
+            "district": "Howrah",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "West Bengal",
+            "district": "Jalpaiguri",
+            "listed_from": "2023-09-06",
+            "listed_in": "Third phase"
+        },
+        {
+            "state": "West Bengal",
+            "district": "Jhargram",
+            "listed_from": "2026-08-03",
+            "listed_in": "Eighth phase"
+        },
+        {
+            "state": "West Bengal",
+            "district": "Kochbihar",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "West Bengal",
+            "district": "Kolkata",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "West Bengal",
+            "district": "Malda",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "West Bengal",
+            "district": "Murshidabad",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "West Bengal",
+            "district": "Nadia",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "West Bengal",
+            "district": "North 24 Parganas",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "West Bengal",
+            "district": "Paschim Bardhaman",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "West Bengal",
+            "district": "Paschim Medinipur",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "West Bengal",
+            "district": "Purba Bardhaman",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "West Bengal",
+            "district": "Purba Medinipur",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "West Bengal",
+            "district": "Purulia",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "West Bengal",
+            "district": "South 24 Parganas",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        },
+        {
+            "state": "West Bengal",
+            "district": "Uttar Dinajpur",
+            "listed_from": "2021-06-23",
+            "listed_in": "First phase"
+        }
+    ]
+}

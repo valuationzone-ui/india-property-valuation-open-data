@@ -1,0 +1,353 @@
+{
+  "dataset_name": "India State and UT Land Records (Record of Rights) Portals 2026",
+  "publisher": "ValuationZone.in",
+  "canonical_url": "https://valuationzone.in/open-data/",
+  "landing_page": "https://valuationzone.in/land-records/",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "cite_as": "ValuationZone (2026). India State and UT Land Records (Record of Rights) Portals 2026. https://valuationzone.in/open-data/",
+  "description": "Official Record-of-Rights portal and the records it holds for each Indian state and union territory, checked against the Department of Land Resources list.",
+  "last_updated": "2026-12-04",
+  "record_count": 34,
+  "records": [
+    {
+      "state_slug": "andaman-nicobar",
+      "state_name": "Andaman & Nicobar Islands",
+      "portal_name": "Dweep Bhoomi",
+      "portal_url": "https://dweepbhoomi.andamannicobar.gov.in/",
+      "records": "Record of Rights; Property card; Bhunaksha",
+      "valuer_note": null,
+      "guide_url": null,
+      "as_of": "2026-12-04"
+    },
+    {
+      "state_slug": "andhra-pradesh",
+      "state_name": "Andhra Pradesh",
+      "portal_name": "Meebhoomi",
+      "portal_url": "https://meebhoomi.ap.gov.in/",
+      "records": "Adangal; ROR-1B; FMB and LP maps; e-passbook",
+      "valuer_note": null,
+      "guide_url": "https://valuationzone.in/land-records/andhra-pradesh/",
+      "as_of": "2026-12-04"
+    },
+    {
+      "state_slug": "arunachal-pradesh",
+      "state_name": "Arunachal Pradesh",
+      "portal_name": null,
+      "portal_url": null,
+      "records": null,
+      "valuer_note": "No Record-of-Rights portal is listed for Arunachal Pradesh on the Department of Land Resources list.",
+      "guide_url": null,
+      "as_of": "2026-12-04"
+    },
+    {
+      "state_slug": "assam",
+      "state_name": "Assam",
+      "portal_name": "Dharitree (ILRMS)",
+      "portal_url": "https://ilrms.assam.gov.in/",
+      "records": "Jamabandi (Record of Rights); Certified copy through RTPS Assam (rtps.assam.gov.in)",
+      "valuer_note": null,
+      "guide_url": null,
+      "as_of": "2026-12-04"
+    },
+    {
+      "state_slug": "bihar",
+      "state_name": "Bihar",
+      "portal_name": "Bihar Bhumi",
+      "portal_url": "https://biharbhumi.bihar.gov.in/",
+      "records": "Jamabandi panji (Register II); Khatiyan; LPC (land possession certificate); Dakhil-kharij (mutation)",
+      "valuer_note": null,
+      "guide_url": "https://valuationzone.in/land-records/bihar/",
+      "as_of": "2026-12-04"
+    },
+    {
+      "state_slug": "chandigarh",
+      "state_name": "Chandigarh",
+      "portal_name": "Online Jamabandi",
+      "portal_url": "https://revenue.chd.gov.in/",
+      "records": "Jamabandi nakal; Mutation copy",
+      "valuer_note": null,
+      "guide_url": null,
+      "as_of": "2026-12-04"
+    },
+    {
+      "state_slug": "chhattisgarh",
+      "state_name": "Chhattisgarh",
+      "portal_name": "Bhuiyan",
+      "portal_url": "https://bhuiyan.cg.nic.in/",
+      "records": "B-I (khatauni); P-II (khasra); Mutation register",
+      "valuer_note": null,
+      "guide_url": "https://valuationzone.in/land-records/chhattisgarh/",
+      "as_of": "2026-12-04"
+    },
+    {
+      "state_slug": "delhi",
+      "state_name": "Delhi",
+      "portal_name": "Indraprastha Bhu-lekh",
+      "portal_url": "https://dlrc.delhi.gov.in/",
+      "records": "Khata details for villages under the Delhi Land Reforms Act",
+      "valuer_note": null,
+      "guide_url": null,
+      "as_of": "2026-12-04"
+    },
+    {
+      "state_slug": "dnh-daman-diu",
+      "state_name": "Dadra & Nagar Haveli and Daman & Diu",
+      "portal_name": "SUGAM",
+      "portal_url": "https://sugam.dddgov.in/",
+      "records": "Copy of Record of Rights; Online mutation; Rural land tax",
+      "valuer_note": null,
+      "guide_url": null,
+      "as_of": "2026-12-04"
+    },
+    {
+      "state_slug": "goa",
+      "state_name": "Goa",
+      "portal_name": "DSLR Land Records",
+      "portal_url": "https://dslr.goa.gov.in/",
+      "records": "Form I and XIV; Form D; Mutation status",
+      "valuer_note": null,
+      "guide_url": "https://valuationzone.in/land-records/goa/",
+      "as_of": "2026-12-04"
+    },
+    {
+      "state_slug": "gujarat",
+      "state_name": "Gujarat",
+      "portal_name": "AnyRoR",
+      "portal_url": "https://anyror.gujarat.gov.in/",
+      "records": "VF-7/12; VF-8A; VF-6 mutation entries; 135-D notice",
+      "valuer_note": "Like the Maharashtra 7/12, the Gujarat VF-7/12 records area in metric units (hectare, are and square metre), so a figure quoted in vigha or guntha by a seller has to be converted before it is compared with the record.",
+      "guide_url": "https://valuationzone.in/land-records/gujarat/",
+      "as_of": "2026-12-04"
+    },
+    {
+      "state_slug": "haryana",
+      "state_name": "Haryana",
+      "portal_name": "Jamabandi Haryana",
+      "portal_url": "https://jamabandi.nic.in/",
+      "records": "Jamabandi nakal; Khewat and khatoni; Mutation",
+      "valuer_note": null,
+      "guide_url": "https://valuationzone.in/land-records/haryana/",
+      "as_of": "2026-12-04"
+    },
+    {
+      "state_slug": "himachal-pradesh",
+      "state_name": "Himachal Pradesh",
+      "portal_name": "HimBhoomi",
+      "portal_url": "https://himbhoomilmk.nic.in/",
+      "records": "Jamabandi; Shajra nasab",
+      "valuer_note": null,
+      "guide_url": null,
+      "as_of": "2026-12-04"
+    },
+    {
+      "state_slug": "jharkhand",
+      "state_name": "Jharkhand",
+      "portal_name": "Jharbhoomi",
+      "portal_url": "https://jharbhoomi.jharkhand.gov.in/",
+      "records": "Khatiyan (khata); Register II; Khesra",
+      "valuer_note": null,
+      "guide_url": "https://valuationzone.in/land-records/jharkhand/",
+      "as_of": "2026-12-04"
+    },
+    {
+      "state_slug": "jk",
+      "state_name": "Jammu & Kashmir",
+      "portal_name": "Revenue Department portal",
+      "portal_url": "https://jkrevenue.nic.in/",
+      "records": "Record of Rights and jamabandi status; Girdawari",
+      "valuer_note": null,
+      "guide_url": null,
+      "as_of": "2026-12-04"
+    },
+    {
+      "state_slug": "karnataka",
+      "state_name": "Karnataka",
+      "portal_name": "Bhoomi",
+      "portal_url": "https://landrecords.karnataka.gov.in/",
+      "records": "RTC (pahani); Mutation register; i-RTC",
+      "valuer_note": null,
+      "guide_url": "https://valuationzone.in/land-records/karnataka/",
+      "as_of": "2026-12-04"
+    },
+    {
+      "state_slug": "kerala",
+      "state_name": "Kerala",
+      "portal_name": "Revenue e-Services (ReLIS) and Ente Bhoomi",
+      "portal_url": "https://revenue.kerala.gov.in/",
+      "records": "Thandaper; Land verification; Ente Bhoomi (entebhoomi.kerala.gov.in) for digitally surveyed villages",
+      "valuer_note": "Villages already covered by the digital resurvey are searched on Ente Bhoomi; other villages are on the Revenue e-Services portal.",
+      "guide_url": "https://valuationzone.in/land-records/kerala/",
+      "as_of": "2026-12-04"
+    },
+    {
+      "state_slug": "ladakh",
+      "state_name": "Ladakh",
+      "portal_name": "Ladakh Land Records (LaLR)",
+      "portal_url": "https://landrecords.ladakh.gov.in/",
+      "records": "Record of Rights; Jamabandi; Girdawari; Mutation",
+      "valuer_note": null,
+      "guide_url": null,
+      "as_of": "2026-12-04"
+    },
+    {
+      "state_slug": "madhya-pradesh",
+      "state_name": "Madhya Pradesh",
+      "portal_name": "MP Bhulekh (WebGIS 2.0)",
+      "portal_url": "https://webgis2.mpbhulekh.gov.in/",
+      "records": "Khasra; Khatauni; Naksha (map); Bhu-adhikar pustika",
+      "valuer_note": null,
+      "guide_url": "https://valuationzone.in/land-records/madhya-pradesh/",
+      "as_of": "2026-12-04"
+    },
+    {
+      "state_slug": "maharashtra",
+      "state_name": "Maharashtra",
+      "portal_name": "Mahabhulekh (Mahabhumi)",
+      "portal_url": "https://bhulekh.mahabhumi.gov.in/",
+      "records": "7/12 extract; 8A; Property card; Ferfar (mutation entry)",
+      "valuer_note": "The 7/12 gives area in hectare and are (H.R.): 1-20 means 1 hectare 20 ares, about 2.97 acres, not 1 acre 20 gunthas. Pot kharab (land classed as uncultivable) is shown separately and has to be subtracted before the area is compared with a price per acre.",
+      "guide_url": "https://valuationzone.in/land-records/maharashtra/",
+      "as_of": "2026-12-04"
+    },
+    {
+      "state_slug": "meghalaya",
+      "state_name": "Meghalaya",
+      "portal_name": null,
+      "portal_url": null,
+      "records": null,
+      "valuer_note": "No Record-of-Rights portal is listed for Meghalaya on the Department of Land Resources list.",
+      "guide_url": null,
+      "as_of": "2026-12-04"
+    },
+    {
+      "state_slug": "mizoram",
+      "state_name": "Mizoram",
+      "portal_name": null,
+      "portal_url": null,
+      "records": null,
+      "valuer_note": "No Record-of-Rights portal is listed for Mizoram on the Department of Land Resources list.",
+      "guide_url": null,
+      "as_of": "2026-12-04"
+    },
+    {
+      "state_slug": "nagaland",
+      "state_name": "Nagaland",
+      "portal_name": null,
+      "portal_url": null,
+      "records": null,
+      "valuer_note": "No Record-of-Rights portal is listed for Nagaland on the Department of Land Resources list.",
+      "guide_url": null,
+      "as_of": "2026-12-04"
+    },
+    {
+      "state_slug": "odisha",
+      "state_name": "Odisha",
+      "portal_name": "Bhulekh Odisha",
+      "portal_url": "https://bhulekh.ori.nic.in/",
+      "records": "RoR (khatiyan); Plot details; Village map",
+      "valuer_note": null,
+      "guide_url": "https://valuationzone.in/land-records/odisha/",
+      "as_of": "2026-12-04"
+    },
+    {
+      "state_slug": "puducherry",
+      "state_name": "Puducherry",
+      "portal_name": "Nilamagal",
+      "portal_url": "https://nilamagal.py.gov.in/",
+      "records": "Patta (search by patta number or R.S. number)",
+      "valuer_note": null,
+      "guide_url": null,
+      "as_of": "2026-12-04"
+    },
+    {
+      "state_slug": "punjab",
+      "state_name": "Punjab",
+      "portal_name": "Punjab Land Records",
+      "portal_url": "https://jamabandi.punjab.gov.in/",
+      "records": "Jamabandi (fard); Khewat; Khatouni; Khasra; Intkal (mutation); Roznamcha",
+      "valuer_note": null,
+      "guide_url": "https://valuationzone.in/land-records/punjab/",
+      "as_of": "2026-12-04"
+    },
+    {
+      "state_slug": "rajasthan",
+      "state_name": "Rajasthan",
+      "portal_name": "Apna Khata (e-Dharti)",
+      "portal_url": "https://apnakhata.rajasthan.gov.in/",
+      "records": "Jamabandi; Namantaran (mutation) copy",
+      "valuer_note": null,
+      "guide_url": null,
+      "as_of": "2026-12-04"
+    },
+    {
+      "state_slug": "sikkim",
+      "state_name": "Sikkim",
+      "portal_name": "ILRMS Sikkim",
+      "portal_url": "https://ilrms.sikkim.gov.in/",
+      "records": "Parcha (Record of Rights); Encumbrance check; Bhunaksha",
+      "valuer_note": null,
+      "guide_url": null,
+      "as_of": "2026-12-04"
+    },
+    {
+      "state_slug": "tamil-nadu",
+      "state_name": "Tamil Nadu",
+      "portal_name": "e-Services of Land Records",
+      "portal_url": "https://eservices.tn.gov.in/",
+      "records": "Patta; Chitta; A-register; FMB sketch; TSLR (town survey land register, urban)",
+      "valuer_note": "Town survey lands are recorded in the TSLR rather than in patta and chitta, so an urban plot is checked in a different register from farm land.",
+      "guide_url": "https://valuationzone.in/land-records/tamil-nadu/",
+      "as_of": "2026-12-04"
+    },
+    {
+      "state_slug": "telangana",
+      "state_name": "Telangana",
+      "portal_name": "Bhu Bharati",
+      "portal_url": "https://bhubharati.telangana.gov.in/",
+      "records": "Record of Rights; Pattadar passbook; Encumbrance details",
+      "valuer_note": "Bhu Bharati is the current portal; older searches and printouts may still refer to Dharani, the portal it replaced.",
+      "guide_url": "https://valuationzone.in/land-records/telangana/",
+      "as_of": "2026-12-04"
+    },
+    {
+      "state_slug": "tripura",
+      "state_name": "Tripura",
+      "portal_name": "e-Jami",
+      "portal_url": "https://jami.tripura.gov.in/",
+      "records": "RoR (khatian); Plot history; Mutation",
+      "valuer_note": null,
+      "guide_url": null,
+      "as_of": "2026-12-04"
+    },
+    {
+      "state_slug": "uttar-pradesh",
+      "state_name": "Uttar Pradesh",
+      "portal_name": "UP Bhulekh",
+      "portal_url": "https://upbhulekh.gov.in/",
+      "records": "Khatauni; Khasra (gata); Plot status",
+      "valuer_note": null,
+      "guide_url": "https://valuationzone.in/land-records/uttar-pradesh/",
+      "as_of": "2026-12-04"
+    },
+    {
+      "state_slug": "uttarakhand",
+      "state_name": "Uttarakhand",
+      "portal_name": "Bhulekh Uttarakhand",
+      "portal_url": "https://bhulekh.uk.gov.in/",
+      "records": "Public Record of Rights",
+      "valuer_note": null,
+      "guide_url": null,
+      "as_of": "2026-12-04"
+    },
+    {
+      "state_slug": "west-bengal",
+      "state_name": "West Bengal",
+      "portal_name": "Banglarbhumi",
+      "portal_url": "https://banglarbhumi.gov.in/",
+      "records": "Khatian; Plot information; Mutation; Khajna (land revenue)",
+      "valuer_note": null,
+      "guide_url": "https://valuationzone.in/land-records/west-bengal/",
+      "as_of": "2026-12-04"
+    }
+  ]
+}

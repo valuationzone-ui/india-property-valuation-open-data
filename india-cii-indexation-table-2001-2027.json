@@ -1,0 +1,115 @@
+{
+  "dataset_name": "India Official Cost Inflation Index (CII) Table FY 2001-02 to FY 2026-27",
+  "publisher": "ValuationZone.in",
+  "canonical_url": "https://valuationzone.in/cii-indexation-calculator/",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "official_source": "https://www.incometaxindia.gov.in/cost-inflation-index",
+  "latest_notification": "CBDT Notification No. 85/2026 dated 15 July 2026 (FY 2026-27 = 384)",
+  "base_year": "2001-02 (100)",
+  "values": [
+    {
+      "financial_year": "2001-02",
+      "cii": 100
+    },
+    {
+      "financial_year": "2002-03",
+      "cii": 105
+    },
+    {
+      "financial_year": "2003-04",
+      "cii": 109
+    },
+    {
+      "financial_year": "2004-05",
+      "cii": 113
+    },
+    {
+      "financial_year": "2005-06",
+      "cii": 117
+    },
+    {
+      "financial_year": "2006-07",
+      "cii": 122
+    },
+    {
+      "financial_year": "2007-08",
+      "cii": 129
+    },
+    {
+      "financial_year": "2008-09",
+      "cii": 137
+    },
+    {
+      "financial_year": "2009-10",
+      "cii": 148
+    },
+    {
+      "financial_year": "2010-11",
+      "cii": 167
+    },
+    {
+      "financial_year": "2011-12",
+      "cii": 184
+    },
+    {
+      "financial_year": "2012-13",
+      "cii": 200
+    },
+    {
+      "financial_year": "2013-14",
+      "cii": 220
+    },
+    {
+      "financial_year": "2014-15",
+      "cii": 240
+    },
+    {
+      "financial_year": "2015-16",
+      "cii": 254
+    },
+    {
+      "financial_year": "2016-17",
+      "cii": 264
+    },
+    {
+      "financial_year": "2017-18",
+      "cii": 272
+    },
+    {
+      "financial_year": "2018-19",
+      "cii": 280
+    },
+    {
+      "financial_year": "2019-20",
+      "cii": 289
+    },
+    {
+      "financial_year": "2020-21",
+      "cii": 301
+    },
+    {
+      "financial_year": "2021-22",
+      "cii": 317
+    },
+    {
+      "financial_year": "2022-23",
+      "cii": 331
+    },
+    {
+      "financial_year": "2023-24",
+      "cii": 348
+    },
+    {
+      "financial_year": "2024-25",
+      "cii": 363
+    },
+    {
+      "financial_year": "2025-26",
+      "cii": 376
+    },
+    {
+      "financial_year": "2026-27",
+      "cii": 384
+    }
+  ]
+}

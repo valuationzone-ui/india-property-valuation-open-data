@@ -1,0 +1,35 @@
+state_slug,state_name,portal_name,portal_url,records,valuer_note,guide_url,as_of
+andaman-nicobar,Andaman & Nicobar Islands,Dweep Bhoomi,https://dweepbhoomi.andamannicobar.gov.in/,Record of Rights; Property card; Bhunaksha,,,2026-12-04
+andhra-pradesh,Andhra Pradesh,Meebhoomi,https://meebhoomi.ap.gov.in/,Adangal; ROR-1B; FMB and LP maps; e-passbook,,https://valuationzone.in/land-records/andhra-pradesh/,2026-12-04
+arunachal-pradesh,Arunachal Pradesh,,,,No Record-of-Rights portal is listed for Arunachal Pradesh on the Department of Land Resources list.,,2026-12-04
+assam,Assam,Dharitree (ILRMS),https://ilrms.assam.gov.in/,Jamabandi (Record of Rights); Certified copy through RTPS Assam (rtps.assam.gov.in),,,2026-12-04
+bihar,Bihar,Bihar Bhumi,https://biharbhumi.bihar.gov.in/,Jamabandi panji (Register II); Khatiyan; LPC (land possession certificate); Dakhil-kharij (mutation),,https://valuationzone.in/land-records/bihar/,2026-12-04
+chandigarh,Chandigarh,Online Jamabandi,https://revenue.chd.gov.in/,Jamabandi nakal; Mutation copy,,,2026-12-04
+chhattisgarh,Chhattisgarh,Bhuiyan,https://bhuiyan.cg.nic.in/,B-I (khatauni); P-II (khasra); Mutation register,,https://valuationzone.in/land-records/chhattisgarh/,2026-12-04
+delhi,Delhi,Indraprastha Bhu-lekh,https://dlrc.delhi.gov.in/,Khata details for villages under the Delhi Land Reforms Act,,,2026-12-04
+dnh-daman-diu,Dadra & Nagar Haveli and Daman & Diu,SUGAM,https://sugam.dddgov.in/,Copy of Record of Rights; Online mutation; Rural land tax,,,2026-12-04
+goa,Goa,DSLR Land Records,https://dslr.goa.gov.in/,Form I and XIV; Form D; Mutation status,,https://valuationzone.in/land-records/goa/,2026-12-04
+gujarat,Gujarat,AnyRoR,https://anyror.gujarat.gov.in/,VF-7/12; VF-8A; VF-6 mutation entries; 135-D notice,"Like the Maharashtra 7/12, the Gujarat VF-7/12 records area in metric units (hectare, are and square metre), so a figure quoted in vigha or guntha by a seller has to be converted before it is compared with the record.",https://valuationzone.in/land-records/gujarat/,2026-12-04
+haryana,Haryana,Jamabandi Haryana,https://jamabandi.nic.in/,Jamabandi nakal; Khewat and khatoni; Mutation,,https://valuationzone.in/land-records/haryana/,2026-12-04
+himachal-pradesh,Himachal Pradesh,HimBhoomi,https://himbhoomilmk.nic.in/,Jamabandi; Shajra nasab,,,2026-12-04
+jharkhand,Jharkhand,Jharbhoomi,https://jharbhoomi.jharkhand.gov.in/,Khatiyan (khata); Register II; Khesra,,https://valuationzone.in/land-records/jharkhand/,2026-12-04
+jk,Jammu & Kashmir,Revenue Department portal,https://jkrevenue.nic.in/,Record of Rights and jamabandi status; Girdawari,,,2026-12-04
+karnataka,Karnataka,Bhoomi,https://landrecords.karnataka.gov.in/,RTC (pahani); Mutation register; i-RTC,,https://valuationzone.in/land-records/karnataka/,2026-12-04
+kerala,Kerala,Revenue e-Services (ReLIS) and Ente Bhoomi,https://revenue.kerala.gov.in/,Thandaper; Land verification; Ente Bhoomi (entebhoomi.kerala.gov.in) for digitally surveyed villages,Villages already covered by the digital resurvey are searched on Ente Bhoomi; other villages are on the Revenue e-Services portal.,https://valuationzone.in/land-records/kerala/,2026-12-04
+ladakh,Ladakh,Ladakh Land Records (LaLR),https://landrecords.ladakh.gov.in/,Record of Rights; Jamabandi; Girdawari; Mutation,,,2026-12-04
+madhya-pradesh,Madhya Pradesh,MP Bhulekh (WebGIS 2.0),https://webgis2.mpbhulekh.gov.in/,Khasra; Khatauni; Naksha (map); Bhu-adhikar pustika,,https://valuationzone.in/land-records/madhya-pradesh/,2026-12-04
+maharashtra,Maharashtra,Mahabhulekh (Mahabhumi),https://bhulekh.mahabhumi.gov.in/,7/12 extract; 8A; Property card; Ferfar (mutation entry),"The 7/12 gives area in hectare and are (H.R.): 1-20 means 1 hectare 20 ares, about 2.97 acres, not 1 acre 20 gunthas. Pot kharab (land classed as uncultivable) is shown separately and has to be subtracted before the area is compared with a price per acre.",https://valuationzone.in/land-records/maharashtra/,2026-12-04
+meghalaya,Meghalaya,,,,No Record-of-Rights portal is listed for Meghalaya on the Department of Land Resources list.,,2026-12-04
+mizoram,Mizoram,,,,No Record-of-Rights portal is listed for Mizoram on the Department of Land Resources list.,,2026-12-04
+nagaland,Nagaland,,,,No Record-of-Rights portal is listed for Nagaland on the Department of Land Resources list.,,2026-12-04
+odisha,Odisha,Bhulekh Odisha,https://bhulekh.ori.nic.in/,RoR (khatiyan); Plot details; Village map,,https://valuationzone.in/land-records/odisha/,2026-12-04
+puducherry,Puducherry,Nilamagal,https://nilamagal.py.gov.in/,Patta (search by patta number or R.S. number),,,2026-12-04
+punjab,Punjab,Punjab Land Records,https://jamabandi.punjab.gov.in/,Jamabandi (fard); Khewat; Khatouni; Khasra; Intkal (mutation); Roznamcha,,https://valuationzone.in/land-records/punjab/,2026-12-04
+rajasthan,Rajasthan,Apna Khata (e-Dharti),https://apnakhata.rajasthan.gov.in/,Jamabandi; Namantaran (mutation) copy,,,2026-12-04
+sikkim,Sikkim,ILRMS Sikkim,https://ilrms.sikkim.gov.in/,Parcha (Record of Rights); Encumbrance check; Bhunaksha,,,2026-12-04
+tamil-nadu,Tamil Nadu,e-Services of Land Records,https://eservices.tn.gov.in/,"Patta; Chitta; A-register; FMB sketch; TSLR (town survey land register, urban)","Town survey lands are recorded in the TSLR rather than in patta and chitta, so an urban plot is checked in a different register from farm land.",https://valuationzone.in/land-records/tamil-nadu/,2026-12-04
+telangana,Telangana,Bhu Bharati,https://bhubharati.telangana.gov.in/,Record of Rights; Pattadar passbook; Encumbrance details,"Bhu Bharati is the current portal; older searches and printouts may still refer to Dharani, the portal it replaced.",https://valuationzone.in/land-records/telangana/,2026-12-04
+tripura,Tripura,e-Jami,https://jami.tripura.gov.in/,RoR (khatian); Plot history; Mutation,,,2026-12-04
+uttar-pradesh,Uttar Pradesh,UP Bhulekh,https://upbhulekh.gov.in/,Khatauni; Khasra (gata); Plot status,,https://valuationzone.in/land-records/uttar-pradesh/,2026-12-04
+uttarakhand,Uttarakhand,Bhulekh Uttarakhand,https://bhulekh.uk.gov.in/,Public Record of Rights,,,2026-12-04
+west-bengal,West Bengal,Banglarbhumi,https://banglarbhumi.gov.in/,Khatian; Plot information; Mutation; Khajna (land revenue),,https://valuationzone.in/land-records/west-bengal/,2026-12-04

@@ -1,0 +1,30 @@
+state_slug,state_name,unit,sq_ft,sq_m,acre,equals,local_variation,guide_url,as_of
+andhra-pradesh,Andhra Pradesh,Cent,435.6,40.4686,0.01,100 cent = 1 acre,,https://valuationzone.in/land-area-converter/andhra-pradesh/,2026-12-04
+andhra-pradesh,Andhra Pradesh,Ankanam,72.0,6.689,0.001653,605 ankanam = 1 acre,,https://valuationzone.in/land-area-converter/andhra-pradesh/,2026-12-04
+andhra-pradesh,Andhra Pradesh,Gunta,1089.0,101.1714,0.025,40 gunta = 1 acre,,https://valuationzone.in/land-area-converter/andhra-pradesh/,2026-12-04
+assam,Assam,Bigha,14400.0,1337.8038,0.330579,5 katha,Differs in the Barak Valley (Cachar),https://valuationzone.in/land-area-converter/assam/,2026-12-04
+assam,Assam,Katha,2880.0,267.5608,0.066116,20 lessa,Differs in the Barak Valley (Cachar),https://valuationzone.in/land-area-converter/assam/,2026-12-04
+assam,Assam,Lessa,144.0,13.378,0.003306,,,https://valuationzone.in/land-area-converter/assam/,2026-12-04
+gujarat,Gujarat,Are,1076.39,99.9999,0.024711,100 square metres; 100 are = 1 hectare,,https://valuationzone.in/land-area-converter/gujarat/,2026-12-04
+gujarat,Gujarat,Hectare,107639.1,9999.9996,2.471054,100 are; about 2.47 acres,,https://valuationzone.in/land-area-converter/gujarat/,2026-12-04
+haryana,Haryana,Kanal,5445.0,505.8571,0.125,20 marla; 8 kanal = 1 acre,Older records may use a different karam length,https://valuationzone.in/land-area-converter/haryana/,2026-12-04
+haryana,Haryana,Marla,272.25,25.2929,0.00625,9 sarsai,Depends on the karam length used in the village record,https://valuationzone.in/land-area-converter/haryana/,2026-12-04
+himachal-pradesh,Himachal Pradesh,Bigha,8712.0,809.3713,0.2,,Differs in parts of Kangra,https://valuationzone.in/land-area-converter/himachal-pradesh/,2026-12-04
+himachal-pradesh,Himachal Pradesh,Kanal,5445.0,505.8571,0.125,20 marla,,https://valuationzone.in/land-area-converter/himachal-pradesh/,2026-12-04
+karnataka,Karnataka,Gunta,1089.0,101.1714,0.025,40 gunta = 1 acre,,https://valuationzone.in/land-area-converter/karnataka/,2026-12-04
+karnataka,Karnataka,Cent,435.6,40.4686,0.01,100 cent = 1 acre,,https://valuationzone.in/land-area-converter/karnataka/,2026-12-04
+maharashtra,Maharashtra,Guntha,1089.0,101.1714,0.025,40 guntha = 1 acre,,https://valuationzone.in/land-area-converter/maharashtra/,2026-12-04
+maharashtra,Maharashtra,Are,1076.39,99.9999,0.024711,100 square metres; 100 are = 1 hectare,,https://valuationzone.in/land-area-converter/maharashtra/,2026-12-04
+punjab,Punjab,Kanal,5445.0,505.8571,0.125,20 marla; 8 kanal = 1 acre,Older records may use a different karam (pace) length,https://valuationzone.in/land-area-converter/punjab/,2026-12-04
+punjab,Punjab,Marla,272.25,25.2929,0.00625,9 sarsai (square karam of 5.5 ft),Depends on the karam length used in the village record,https://valuationzone.in/land-area-converter/punjab/,2026-12-04
+rajasthan,Rajasthan,Pucca bigha,27225.0,2529.2853,0.625,used mainly in eastern Rajasthan,Varies by district,https://valuationzone.in/land-area-converter/rajasthan/,2026-12-04
+rajasthan,Rajasthan,Kachha bigha,17424.0,1618.7426,0.4,used mainly in western Rajasthan,Varies by district,https://valuationzone.in/land-area-converter/rajasthan/,2026-12-04
+tamil-nadu,Tamil Nadu,Cent,435.6,40.4686,0.01,100 cent = 1 acre,,https://valuationzone.in/land-area-converter/tamil-nadu/,2026-12-04
+tamil-nadu,Tamil Nadu,Ground,2400.0,222.9673,0.055096,,,https://valuationzone.in/land-area-converter/tamil-nadu/,2026-12-04
+tamil-nadu,Tamil Nadu,Are,1076.39,99.9999,0.024711,100 square metres; 100 are = 1 hectare,,https://valuationzone.in/land-area-converter/tamil-nadu/,2026-12-04
+telangana,Telangana,Gunta,1089.0,101.1714,0.025,40 gunta = 1 acre,,https://valuationzone.in/land-area-converter/telangana/,2026-12-04
+telangana,Telangana,Ankanam,72.0,6.689,0.001653,605 ankanam = 1 acre,,https://valuationzone.in/land-area-converter/telangana/,2026-12-04
+west-bengal,West Bengal,Bigha,14400.0,1337.8038,0.330579,20 katha,,https://valuationzone.in/land-area-converter/west-bengal/,2026-12-04
+west-bengal,West Bengal,Katha,720.0,66.8902,0.016529,16 chatak,,https://valuationzone.in/land-area-converter/west-bengal/,2026-12-04
+west-bengal,West Bengal,Chatak,45.0,4.1806,0.001033,,,https://valuationzone.in/land-area-converter/west-bengal/,2026-12-04
+west-bengal,West Bengal,Decimal (satak),435.6,40.4686,0.01,100 decimal = 1 acre,,https://valuationzone.in/land-area-converter/west-bengal/,2026-12-04
