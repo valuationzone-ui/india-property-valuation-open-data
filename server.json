@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.valuationzone-ui/valuation-facts",
+  "title": "ValuationZone valuation facts",
+  "description": "Indian stamp duty, hallmarking districts, cost inflation index and land units. Read-only.",
+  "version": "2.2.0",
+  "websiteUrl": "https://valuationzone.in/for-ai/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://valuationzone.in/mcp.php"
+    }
+  ]
+}
