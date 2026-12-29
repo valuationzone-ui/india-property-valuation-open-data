@@ -3,7 +3,7 @@
   "publisher": "ValuationZone.in",
   "canonical_url": "https://valuationzone.in/stamp-duty-dataset/",
   "license": "https://creativecommons.org/licenses/by/4.0/",
-  "last_updated": "2026-12-04",
+  "last_updated": "2026-12-29",
   "disclaimer": "This is an educational estimate, not a legal opinion or a substitute for verification at the jurisdictional Sub-Registrar Office. Rates, slabs, concessions and caps change by notification. States marked manual_review have conflicting or unconfirmed public data and intentionally do not produce a final number.",
   "state_count": 36,
   "states": {
@@ -32,7 +32,8 @@
           "https://housing.com/news/property-registration-in-andhra-pradesh/amp/",
           "https://homefirstindia.com/blog/article/stamp-duty-registration-charges-andhra-pradesh"
         ]
-      }
+      },
+      "official_check_status": "Checked"
     },
     "arunachal-pradesh": {
       "name": "Arunachal Pradesh",
@@ -46,7 +47,8 @@
         "date": "2026-12-04",
         "result": "not re-checked in this pass (manual review - no figure shown)",
         "sources": []
-      }
+      },
+      "official_check_status": "Not confirmed"
     },
     "assam": {
       "name": "Assam",
@@ -58,7 +60,8 @@
         "date": "2026-12-04",
         "result": "not re-checked in this pass (manual review - no figure shown)",
         "sources": []
-      }
+      },
+      "official_check_status": "Not confirmed"
     },
     "bihar": {
       "name": "Bihar",
@@ -70,7 +73,8 @@
         "date": "2026-12-04",
         "result": "not re-checked in this pass (manual review - no figure shown)",
         "sources": []
-      }
+      },
+      "official_check_status": "Not confirmed"
     },
     "chhattisgarh": {
       "name": "Chhattisgarh",
@@ -94,7 +98,8 @@
           "https://theprint.in/india/chhattisgarh-cabinet-halves-land-registration-fees-for-women-to-promote-economic-empowerment/2905647/"
         ]
       },
-      "signoff_status": "signed"
+      "signoff_status": "signed",
+      "official_check_status": "Partly"
     },
     "goa": {
       "name": "Goa",
@@ -135,7 +140,8 @@
         ],
         "note": "Notification text itself not seen; slabs from consistent July 2026 reports."
       },
-      "signoff_status": "signed"
+      "signoff_status": "signed",
+      "official_check_status": "Not confirmed"
     },
     "gujarat": {
       "name": "Gujarat",
@@ -157,7 +163,8 @@
           "https://homefirstindia.com/blog/article/stamp-duty-registration-charges-gujarat/",
           "https://www.sobha.com/blog/stamp-duty-registration-charges-in-gujarat/"
         ]
-      }
+      },
+      "official_check_status": "Partly"
     },
     "haryana": {
       "name": "Haryana",
@@ -300,7 +307,8 @@
         ],
         "note": "CAG audit confirms the band structure up to Rs 25 lakh; bands above Rs 25 lakh from consistent public schedules."
       },
-      "signoff_status": "signed"
+      "signoff_status": "signed",
+      "official_check_status": "Not confirmed"
     },
     "himachal-pradesh": {
       "name": "Himachal Pradesh",
@@ -312,7 +320,8 @@
         "date": "2026-12-04",
         "result": "not re-checked in this pass (manual review - no figure shown)",
         "sources": []
-      }
+      },
+      "official_check_status": "Not confirmed"
     },
     "jharkhand": {
       "name": "Jharkhand",
@@ -333,7 +342,8 @@
           "https://www.bajajfinserv.in/about-stamp-duty-in-jharkhand",
           "https://squareyards.com/blog/stamp-duty-and-registration-charges-in-jharkhand"
         ]
-      }
+      },
+      "official_check_status": "Not confirmed"
     },
     "karnataka": {
       "name": "Karnataka",
@@ -367,7 +377,7 @@
           "base": "stamp_duty"
         }
       ],
-      "notes": "No gender discount — value slabs apply to all buyers (2% up to Rs 20L, 3% Rs 20L–45L, 5% above Rs 45L). Cess (10% of stamp duty = 0.5% on 5% slab) and urban surcharge (2% of stamp duty = 0.1% on 5% slab; 3% rural) plus 2% registration fee (effective 31 August 2025) bring standard urban total above Rs 45L to 7.6%.",
+      "notes": "No gender discount, value slabs apply to all buyers (2% up to Rs 20L, 3% Rs 20L–45L, 5% above Rs 45L). Cess (10% of stamp duty = 0.5% on 5% slab) and urban surcharge (2% of stamp duty = 0.1% on 5% slab; 3% rural) plus 2% registration fee (effective 31 August 2025) bring standard urban total above Rs 45L to 7.6%.",
       "official_portal": "https://kaveri.karnataka.gov.in/",
       "research_check": {
         "date": "2026-12-04",
@@ -376,7 +386,8 @@
           "https://www.sobha.com/blog/stamp-duty-calculator-karnataka-payment-rates/",
           "https://homefirstindia.com/blog/article/stamp-duty-registration-charges-karnataka"
         ]
-      }
+      },
+      "official_check_status": "Checked"
     },
     "kerala": {
       "name": "Kerala",
@@ -397,7 +408,8 @@
           "https://www.bajajfinserv.in/about-stamp-duty-in-kerala",
           "https://cleartax.in/s/stamp-duty-and-registration-charges-in-kerala"
         ]
-      }
+      },
+      "official_check_status": "Checked"
     },
     "madhya-pradesh": {
       "name": "Madhya Pradesh",
@@ -418,7 +430,8 @@
           "https://homefirstindia.com/blog/article/stamp-duty-registration-charges-madhya-pradesh",
           "https://creditsaison.in/blog/mpigr-madhya-pradesh-sampada-services-guide"
         ]
-      }
+      },
+      "official_check_status": "Partly"
     },
     "maharashtra": {
       "name": "Maharashtra",
@@ -451,7 +464,8 @@
           "https://homefirstindia.com/blog/article/stamp-duty-registration-charges-maharashtra",
           "https://www.godrejcapital.com/media-blog/knowledge-centre/stamp-duty-and-registration-charges-in-maharashtra?ag=HDA_KC9&cp=link"
         ]
-      }
+      },
+      "official_check_status": "Partly"
     },
     "manipur": {
       "name": "Manipur",
@@ -472,7 +486,8 @@
           "https://www.bajajfinserv.in/stamp-duty-and-registration-charges-manipur"
         ],
         "note": "Rs 25,000 registration cap supported by one source only."
-      }
+      },
+      "official_check_status": "Not confirmed"
     },
     "meghalaya": {
       "name": "Meghalaya",
@@ -488,7 +503,8 @@
         "sources": [
           "https://prsindia.org/files/bills_acts/bills_states/mizoram/2024/Bill4of2024MZ.pdf"
         ]
-      }
+      },
+      "official_check_status": "Not confirmed"
     },
     "mizoram": {
       "name": "Mizoram",
@@ -508,7 +524,8 @@
           "https://prsindia.org/files/bills_acts/bills_states/mizoram/2024/Bill4of2024MZ.pdf",
           "https://www.legitquest.com/act/indian-stamp-mizoram-amendment-act-2024/FBF5"
         ]
-      }
+      },
+      "official_check_status": "Not confirmed"
     },
     "nagaland": {
       "name": "Nagaland",
@@ -527,7 +544,8 @@
           "https://dlrs.nagaland.gov.in/wp-content/uploads/2025/01/Act_and_Rules.pdf"
         ]
       },
-      "signoff_status": "signed"
+      "signoff_status": "signed",
+      "official_check_status": "Not confirmed"
     },
     "odisha": {
       "name": "Odisha",
@@ -551,7 +569,8 @@
           "https://housing.com/news/stamp-duty-in-odisha-and-property-registration-charges"
         ]
       },
-      "signoff_status": "signed"
+      "signoff_status": "signed",
+      "official_check_status": "Partly"
     },
     "punjab": {
       "name": "Punjab",
@@ -575,7 +594,8 @@
           "https://www.godrejcapital.com/media-blog/knowledge-centre/stamp-duty-and-registration-charges-in-punjab"
         ]
       },
-      "signoff_status": "signed"
+      "signoff_status": "signed",
+      "official_check_status": "Partly"
     },
     "rajasthan": {
       "name": "Rajasthan",
@@ -588,7 +608,7 @@
       "registration_cap": null,
       "additional_components": [
         {
-          "label": "Cow-protection surcharge",
+          "label": "Cow-protection and natural-calamity surcharges",
           "pct": 20.0,
           "base": "stamp_duty"
         },
@@ -605,7 +625,7 @@
           "max_value": 1000000
         }
       ],
-      "notes": "Two surcharges are charged on the STAMP DUTY amount, not on the property value: 20% (cow protection) and an infrastructure surcharge raised from 10% to 13% by Finance Department notification of 11 February 2026 (10% continues for smaller instruments; a Rs 10 lakh threshold is reported). Sole women buyers pay 5% duty instead of 6%.",
+      "notes": "Two surcharges are charged on the STAMP DUTY amount, not on the property value: 20% (10% cow protection and 10% natural calamity) and an infrastructure surcharge raised from 10% to 13% by Finance Department notification of 11 February 2026 (10% continues for smaller instruments; a Rs 10 lakh threshold is reported). Sole women buyers pay 5% duty instead of 6%.",
       "official_portal": "https://epanjiyan.rajasthan.gov.in/",
       "research_check": {
         "date": "2026-12-04",
@@ -616,7 +636,8 @@
           "https://beaconfiling.com/india/rajasthan-stamp-duty"
         ]
       },
-      "signoff_status": "signed"
+      "signoff_status": "signed",
+      "official_check_status": "Checked"
     },
     "sikkim": {
       "name": "Sikkim",
@@ -647,7 +668,8 @@
           "https://prsindia.org/files/bills_acts/bills_states/mizoram/2024/Bill4of2024MZ.pdf"
         ]
       },
-      "signoff_status": "signed"
+      "signoff_status": "signed",
+      "official_check_status": "Not confirmed"
     },
     "tamil-nadu": {
       "name": "Tamil Nadu",
@@ -656,21 +678,20 @@
       "male_pct": 7.0,
       "female_pct": 7.0,
       "gender_concession": false,
-      "registration_pct": 4.0,
+      "registration_pct": 2,
       "registration_cap": null,
       "additional_components": [],
-      "notes": "Ordinary sale deed: 7% stamp duty and 4% registration fee. Women buyers pay a 3% registration fee on property up to Rs 10 lakh. The first sale of a new flat under a composite-value deed is charged differently (reduced duty and a 2% fee for deeds registered from 1 December 2023; G.O. Ms. No. 166 of 19 December 2025) - not covered by this general calculation.",
+      "notes": "Ordinary sale deed: 7% stamp duty and 2% registration fee, as on the Registration Department's duty and fee table. A further concession for women on low-value property is reported; confirm it at the Sub-Registrar office. The first sale of a new flat under a composite-value deed is charged differently and is not covered by this calculation.",
       "official_portal": "https://tnreginet.gov.in/portal/",
       "research_check": {
-        "date": "2026-12-04",
-        "result": "matches for ordinary sale deeds; composite-value flat rule noted",
+        "date": "2026-12-29",
+        "result": "corrected: registration fee 4% to 2% (official duty and fee table)",
         "sources": [
-          "https://www.stationeryprinting.tn.gov.in/extraordinary/2025/848_Ex_II_2_2025.pdf",
-          "https://homefirstindia.com/blog/article/stamp-duty-registration-charges-tamil-nadu",
-          "https://realtyhunting.com/stamp-duty-in-tamil-nadu/"
-        ],
-        "note": "Some 2026 guides print a 2% fee for all sale deeds; official text seen covers only composite-value flats."
-      }
+          "https://tnreginet.gov.in/portal/webHP?requestType=ApplicationRH&actionVal=openDutyAndFee&screenId=114&UserLocaleID=en"
+        ]
+      },
+      "signoff_status": "pending",
+      "official_check_status": "Checked"
     },
     "telangana": {
       "name": "Telangana",
@@ -719,7 +740,8 @@
           "https://www.ap7am.com/calculators/registration-charges-calculator"
         ]
       },
-      "signoff_status": "signed"
+      "signoff_status": "signed",
+      "official_check_status": "Partly"
     },
     "tripura": {
       "name": "Tripura",
@@ -734,7 +756,8 @@
         "sources": [
           "https://prsindia.org/files/bills_acts/bills_states/mizoram/2024/Bill4of2024MZ.pdf"
         ]
-      }
+      },
+      "official_check_status": "Not confirmed"
     },
     "uttar-pradesh": {
       "name": "Uttar Pradesh",
@@ -756,7 +779,8 @@
           "https://www.newsonair.gov.in/up-cabinet-approves-1-stamp-duty-exemption-for-women-on-property-worth-up-to-1-crore-rupees",
           "https://homefirstindia.com/blog/article/stamp-duty-and-registration-charges-uttar-pradesh/"
         ]
-      }
+      },
+      "official_check_status": "Partly"
     },
     "uttarakhand": {
       "name": "Uttarakhand",
@@ -769,18 +793,19 @@
         "balance_pct": 5.0
       },
       "registration_pct": 2.0,
-      "registration_cap": 25000,
-      "notes": "Women buyers get a 25% concession (3.75%) on value up to Rs 25 lakh, usable twice in a lifetime; 5% applies above. Registration fee is 2% subject to a maximum of Rs 25,000 (official IGRS Uttarakhand fee sheet).",
+      "registration_cap": 50000,
+      "notes": "Women buyers get a 25% concession (3.75%) on value up to Rs 25 lakh, usable twice in a lifetime; 5% applies above. Registration fee is 2% subject to a maximum of Rs 50,000 (notification of 7 November 2025, which raised it from Rs 25,000).",
       "official_portal": "https://registration.uk.gov.in/",
       "research_check": {
-        "date": "2026-12-04",
-        "result": "corrected: registration cap Rs 50,000 to Rs 25,000",
+        "date": "2026-12-29",
+        "result": "corrected: registration cap Rs 25,000 to Rs 50,000 (notification dated 7 November 2025)",
         "sources": [
-          "https://portal.eregistrationukgov.in/resources/Stamp_duty_and_registration_Fee.pdf",
+          "https://cdnbbsr.s3waas.gov.in/s32d579dc29360d8bbfbb4aa541de5afa9/uploads/2025/11/20251118484150001.pdf",
           "https://registration.uk.gov.in/stampduty-registration-fee/"
         ]
       },
-      "signoff_status": "signed"
+      "signoff_status": "pending",
+      "official_check_status": "Checked"
     },
     "west-bengal": {
       "name": "West Bengal",
@@ -794,7 +819,8 @@
         "date": "2026-12-04",
         "result": "not re-checked in this pass (manual review - no figure shown)",
         "sources": []
-      }
+      },
+      "official_check_status": "Checked"
     },
     "andaman-nicobar": {
       "name": "Andaman & Nicobar Islands",
@@ -825,7 +851,8 @@
           "https://1acre.in/stamp-duty-calculator/andaman-nicobar"
         ]
       },
-      "signoff_status": "signed"
+      "signoff_status": "signed",
+      "official_check_status": "Not confirmed"
     },
     "chandigarh": {
       "name": "Chandigarh",
@@ -837,7 +864,8 @@
         "date": "2026-12-04",
         "result": "not re-checked in this pass (manual review - no figure shown)",
         "sources": []
-      }
+      },
+      "official_check_status": "Not confirmed"
     },
     "dnh-daman-diu": {
       "name": "Dadra & Nagar Haveli and Daman & Diu",
@@ -849,7 +877,8 @@
         "date": "2026-12-04",
         "result": "not re-checked in this pass (manual review - no figure shown)",
         "sources": []
-      }
+      },
+      "official_check_status": "Not confirmed"
     },
     "delhi": {
       "name": "Delhi",
@@ -892,19 +921,31 @@
           "https://zeebiz.com/real-estate/news-delhi-property-purchase-gets-more-expensive-with-1-increase-in-transfer-duty-buying-house-in-delhi-stamp-duty-property-registration-stst-244359"
         ]
       },
-      "signoff_status": "signed"
+      "signoff_status": "signed",
+      "official_check_status": "Checked"
     },
     "jk": {
       "name": "Jammu & Kashmir",
-      "calc_type": "manual_review",
+      "calc_type": "flat",
       "confidence": "medium-high",
-      "manual_review_reason": "Current secondary sources conflict between 5% and 7% general duty, and the concession structure distinguishes qualifying female family members from husband-wife joint ownership as separate categories.",
+      "male_pct": 7,
+      "female_pct": 3,
+      "gender_concession": true,
+      "mixed_pct": 5,
+      "registration_pct": 1.2,
+      "registration_cap": null,
+      "additional_components": [],
+      "notes": "Conveyance: 7% of market value; 3% where registered in the name of a female member of the family; 5% jointly in the names of husband and wife (the joint rate is not calculated here). Registration fee 1.2%. From the Department of Registration fee chart, which it says is for reference and to be cross-checked with the notifications.",
       "official_portal": "https://ngdrs.jk.gov.in/",
       "research_check": {
-        "date": "2026-12-04",
-        "result": "not re-checked in this pass (manual review - no figure shown)",
-        "sources": []
-      }
+        "date": "2026-12-29",
+        "result": "corrected: official chart shows 7% general, 3% female, 5% joint, 1.2% fee (was no figure)",
+        "sources": [
+          "https://igr.jk.gov.in/services.html"
+        ]
+      },
+      "signoff_status": "pending",
+      "official_check_status": "Checked"
     },
     "ladakh": {
       "name": "Ladakh",
@@ -916,7 +957,8 @@
         "date": "2026-12-04",
         "result": "not re-checked in this pass (manual review - no figure shown)",
         "sources": []
-      }
+      },
+      "official_check_status": "Not confirmed"
     },
     "lakshadweep": {
       "name": "Lakshadweep",
@@ -931,7 +973,8 @@
           "https://teamleaseregtech.com/updates/article/51156/lakshadweep-indian-stamp-amendment-regulation-2025/",
           "https://lakshadweep.gov.in/document/notification-regarding-lakshadweep-registration-amendment-regulation-2026-and-lakshadweep-indian-stamp-amendment-regulation-2025-vol-lxi-no-57/"
         ]
-      }
+      },
+      "official_check_status": "Not confirmed"
     },
     "puducherry": {
       "name": "Puducherry",
@@ -943,7 +986,9 @@
         "date": "2026-12-04",
         "result": "not re-checked in this pass (manual review - no figure shown)",
         "sources": []
-      }
+      },
+      "official_check_status": "Not confirmed"
     }
-  }
+  },
+  "official_check_page": "https://valuationzone.in/india-stamp-duty-index-2026/"
 }

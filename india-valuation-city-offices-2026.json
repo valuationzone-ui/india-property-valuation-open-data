@@ -39,7 +39,6 @@
         }
     ],
     "note": "District mapping is ValuationZone's; blank where a city's district is not certain. Distances are straight-line between city centres, in km.",
-    "city_count": 286,
     "cities": [
         {
             "city": "Port Blair",

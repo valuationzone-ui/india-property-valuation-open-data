@@ -1,0 +1,51 @@
+{
+  "name": "valuationzone-india-property-data",
+  "title": "India property valuation reference data",
+  "version": "2026.12.2",
+  "homepage": "https://valuationzone.in/open-data/",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "ValuationZone",
+      "email": "contact@valuationzone.in",
+      "role": "publisher"
+    }
+  ],
+  "resources": [
+    {
+      "name": "india-stamp-duty-official-check-2026",
+      "path": "india-stamp-duty-official-check-2026.csv",
+      "format": "csv",
+      "title": "Stamp duty and registration fee by state, with official source and check status"
+    },
+    {
+      "name": "india-cii-indexation-table-2001-2027",
+      "path": "india-cii-indexation-table-2001-2027.csv",
+      "format": "csv",
+      "title": "Cost Inflation Index, FY 2001-02 to FY 2026-27"
+    },
+    {
+      "name": "india-mandatory-hallmarking-districts-2026",
+      "path": "india-mandatory-hallmarking-districts-2026.csv",
+      "format": "csv",
+      "title": "Districts under mandatory hallmarking of gold jewellery"
+    },
+    {
+      "name": "india-land-records-portals-2026",
+      "path": "india-land-records-portals-2026.csv",
+      "format": "csv",
+      "title": "Official land record portals by state and UT"
+    },
+    {
+      "name": "india-land-units-by-state-2026",
+      "path": "india-land-units-by-state-2026.csv",
+      "format": "csv",
+      "title": "Local land units by state (cross-checked with Agriva India Land Data, CC BY 4.0)"
+    }
+  ]
+}

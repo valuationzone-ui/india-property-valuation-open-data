@@ -48,7 +48,7 @@
       "term": "Market Value Guideline (NGDRS CG)",
       "portal_name": "NGDRS Chhattisgarh (ngdrs.cg.gov.in)",
       "portal_url": "https://ngdrs.cg.gov.in/",
-      "revision_note": "Chhattisgarh publishes annual district Market Value Guideline rates via NGDRS Chhattisgarh; standard conveyance applies 5% stamp duty (4% for women) plus 4% registration fee.",
+      "revision_note": "Chhattisgarh publishes annual district Market Value Guideline rates via NGDRS Chhattisgarh; the 2026-27 budget highlights give women buyers half the registration fee. Confirm the current stamp duty and fee on the official portal.",
       "documents_checked": "Bhuiyan Khasra (P-II), B-1 Khatauni, Diversion Order, and Nagar Nigam Tax Assessment",
       "guide_url": "https://valuationzone.in/circle-rate-guide/chhattisgarh/",
       "as_of": "2026-11-28"
@@ -92,7 +92,7 @@
       "term": "Collector Rate (Jamabandi Haryana)",
       "portal_name": "Jamabandi Haryana (jamabandi.nic.in)",
       "portal_url": "https://jamabandi.nic.in/",
-      "revision_note": "Haryana notifies district- and tehsil-wise Collector Rates annually on Jamabandi Haryana; urban properties attract 7% stamp duty for male buyers and 5% for female buyers (plus tiered registration fees).",
+      "revision_note": "Haryana notifies district- and tehsil-wise Collector Rates annually on Jamabandi Haryana; confirm the current stamp duty and registration fee on the official portal.",
       "documents_checked": "Jamabandi Nakal, Intkal (Mutation), HSVP/HSIIDC Allotment/Conveyance Deed, and Property ID (NDC)",
       "guide_url": "https://valuationzone.in/circle-rate-guide/haryana/",
       "as_of": "2026-11-28"
@@ -147,7 +147,7 @@
       "term": "Collector Guideline Rate (SAMPADA 2.0)",
       "portal_name": "MPIGR SAMPADA 2.0 (sampada.mpigr.gov.in)",
       "portal_url": "https://sampada.mpigr.gov.in/",
-      "revision_note": "Madhya Pradesh publishes GIS-enabled Collector Guideline rates annually through SAMPADA 2.0 (revised effective 1 April 2025 across urban and rural zones); standard registration combines 7.5% stamp duty (including municipal/janpad cess) with 3% registration fee.",
+      "revision_note": "Madhya Pradesh publishes GIS-enabled Collector Guideline rates annually through SAMPADA 2.0 (revised effective 1 April 2025 across urban and rural zones); the official chart dated 1 January 2022 shows 5% duty plus local duty and cess, with a 3% registration fee; confirm the current rate.",
       "documents_checked": "MP Bhulekh Khasra (P-II), B-1 Khatauni, Rin Pustika, Diversion Order, and Municipal Property Tax Receipt",
       "guide_url": "https://valuationzone.in/circle-rate-guide/madhya-pradesh/",
       "as_of": "2026-11-28"
@@ -158,7 +158,7 @@
       "term": "Ready Reckoner / Annual Statement of Rates (e-ASR)",
       "portal_name": "IGR Maharashtra e-ASR (easr.igrmaharashtra.gov.in)",
       "portal_url": "https://easr.igrmaharashtra.gov.in/",
-      "revision_note": "Maharashtra kept Ready Reckoner (ASR) rates unchanged for FY 2026-27 from 1 April 2026, maintaining the 1 April 2025 revision (+3.36% rural, +5.95% municipal corporations, +3.39% Mumbai); women buyers receive a 1% stamp-duty concession and registration fee is 1% capped at ₹30,000.",
+      "revision_note": "Maharashtra kept Ready Reckoner (ASR) rates unchanged for FY 2026-27 from 1 April 2026, maintaining the 1 April 2025 revision (+3.36% rural, +5.95% municipal corporations, +3.39% Mumbai); women buyers pay 1% less stamp duty on a home; confirm the current duty and registration fee on the official portal.",
       "documents_checked": "7/12 Extract (Satbara), 8A Khata, PR Card (Property Register Card via Mahabhulekh), and OC/CC",
       "guide_url": "https://valuationzone.in/circle-rate-guide/maharashtra/",
       "as_of": "2026-11-28"
@@ -180,7 +180,7 @@
       "term": "Collector Rate (NGDRS Punjab)",
       "portal_name": "NGDRS Punjab (igrpunjab.gov.in / ngdrs.gov.in)",
       "portal_url": "https://ngdrs.gov.in/NGDRS_Website/valuation.php",
-      "revision_note": "Punjab publishes district Collector Rates across urban, commercial, and agricultural belts through IGR Punjab and NGDRS, with women buyers eligible for a 2% stamp-duty rebate.",
+      "revision_note": "Punjab publishes district Collector Rates across urban, commercial, and agricultural belts through IGR Punjab and NGDRS; confirm any concession for women buyers on the official portal.",
       "documents_checked": "Jamabandi Fard, Girdawari, Intkal (Mutation), GLADA/GMADA/PUDA Allotment, and Municipal TS-1",
       "guide_url": "https://valuationzone.in/circle-rate-guide/punjab/",
       "as_of": "2026-11-28"
@@ -202,7 +202,7 @@
       "term": "Guideline Value (Vazhikatti Mathippu)",
       "portal_name": "TNREGINET (tnreginet.gov.in)",
       "portal_url": "https://tnreginet.gov.in/",
-      "revision_note": "Tamil Nadu's current Guideline Values took effect on 1 July 2024 across districts via TNREGINET, followed by survey-number-level guideline mapping rolled out in June 2026; standard conveyance attracts 7% stamp duty plus 4% registration fee.",
+      "revision_note": "Tamil Nadu's current Guideline Values took effect on 1 July 2024 across districts via TNREGINET, followed by survey-number-level guideline mapping rolled out in June 2026; standard conveyance attracts 7% stamp duty plus 2% registration fee.",
       "documents_checked": "Patta, Chitta, Adangal, A-Register, Town Survey Land Register (TSLR), and TNREGINET Encumbrance Certificate",
       "guide_url": "https://valuationzone.in/circle-rate-guide/tamil-nadu/",
       "as_of": "2026-11-28"
@@ -224,7 +224,7 @@
       "term": "DM Circle Rate (Mulyankan Suchi)",
       "portal_name": "IGRS UP (igrsup.gov.in)",
       "portal_url": "https://igrsup.gov.in/",
-      "revision_note": "Uttar Pradesh executed phased district-wise DM Circle Rate (Mulyankan Suchi) revisions across ~37 districts from April 2025 and major urban centres mid-2025 via downloadable SRO PDFs on IGRSUP; standard stamp duty is 7% plus 1% registration fee (with 1% women's rebate up to ₹10 lakh).",
+      "revision_note": "Uttar Pradesh executed phased district-wise DM Circle Rate (Mulyankan Suchi) revisions across ~37 districts from April 2025 and major urban centres mid-2025 via downloadable SRO PDFs on IGRSUP; women buyers pay 1% less stamp duty on property up to ₹1 crore; confirm the base duty and registration fee on the official portal.",
       "documents_checked": "UP Bhulekh Khatauni, Khasra, Intekhab, Mutation (Dakhil Kharij), and Authority Allotment/Lease Deed",
       "guide_url": "https://valuationzone.in/circle-rate-guide/uttar-pradesh/",
       "as_of": "2026-11-28"

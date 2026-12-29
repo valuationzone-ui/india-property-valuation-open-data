@@ -1,0 +1,370 @@
+{
+  "title": "Stamp duty and registration fee by state, with official source and check status",
+  "publisher": "ValuationZone",
+  "license": "CC-BY-4.0",
+  "reviewed_on": "2026-12-29",
+  "source_page": "https://valuationzone.in/india-stamp-duty-index-2026/",
+  "note": "Figures appear only where read on an official page. Confirm at the Sub-Registrar before a transaction.",
+  "states": [
+    {
+      "state": "Jammu & Kashmir",
+      "status": "Checked",
+      "duty_men": "7%",
+      "duty_women": "3%",
+      "registration_fee": "1.2%",
+      "note": "Husband and wife jointly: 5%. The department calls its chart a reference.",
+      "official_source": "https://igr.jk.gov.in/services.html",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "state": "Delhi",
+      "status": "Checked",
+      "duty_men": "6%",
+      "duty_women": "4%",
+      "registration_fee": "1% + Rs 100",
+      "note": "The page gives no joint-names rate. An extra 1% MCD transfer duty above Rs 25 lakh is also reported; confirm at the Sub-Registrar.",
+      "official_source": "https://revenue.delhi.gov.in/revenue/important-information-regarding-registration-property",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "state": "Rajasthan",
+      "status": "Checked",
+      "duty_men": "6% + surcharge",
+      "duty_women": "5% + surcharge",
+      "registration_fee": "1%",
+      "note": "Surcharge is 33% of the duty: about 7.98% for men, 6.65% for women. SC, ST and BPL women pay 4% duty.",
+      "official_source": "https://epanjiyan.rajasthan.gov.in/assets/PDF/Rates_of_Major_Articles.pdf",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "state": "Uttarakhand",
+      "status": "Checked",
+      "duty_men": "5%",
+      "duty_women": "3.75% up to Rs 25 lakh, then 5%",
+      "registration_fee": "2% (max Rs 50,000)",
+      "note": "Women's concession can be used twice in a lifetime.",
+      "official_source": "https://registration.uk.gov.in/stampduty-registration-fee/",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "state": "Andhra Pradesh",
+      "status": "Checked",
+      "duty_men": "5% + 1.5% transfer duty",
+      "duty_women": "5% + 1.5% transfer duty",
+      "registration_fee": "1%",
+      "note": "Official calculator showed no lower rate for women.",
+      "official_source": "https://registration.ap.gov.in/igrs/DutyFeeCalculator/Property",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "state": "Karnataka",
+      "status": "Checked",
+      "duty_men": "5% + cess and surcharge",
+      "duty_women": "5% + cess and surcharge",
+      "registration_fee": "2%",
+      "note": "No lower rate for women in the official table. Some first flat sales differ.",
+      "official_source": "https://igr.karnataka.gov.in/110/Stamp%20Duty%20and%20Registration%20Fees/en",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "state": "Kerala",
+      "status": "Checked",
+      "duty_men": "8%",
+      "duty_women": "8%",
+      "registration_fee": "2%",
+      "note": "Official ready reckoner as on 1 April 2024.",
+      "official_source": "https://registration.kerala.gov.in/wp-content/uploads/2021/03/Stamp-Duty_Ready_Reckoner.pdf",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "state": "Tamil Nadu",
+      "status": "Checked",
+      "duty_men": "7%",
+      "duty_women": "7%",
+      "registration_fee": "2%",
+      "note": "A lower fee for women on some low-value property is reported, not confirmed.",
+      "official_source": "https://tnreginet.gov.in/portal/webHP?requestType=ApplicationRH&actionVal=openDutyAndFee&screenId=114&UserLocaleID=en",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "state": "West Bengal",
+      "status": "Checked",
+      "duty_men": "Urban 6%, rural 5%; 1% more above Rs 1 crore",
+      "duty_women": "Same as men",
+      "registration_fee": "1%",
+      "note": "Official page last updated 20 May 2025.",
+      "official_source": "https://wbregistration.gov.in/Stamp_duty.aspx",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "state": "Maharashtra",
+      "status": "Partly",
+      "duty_men": "Not confirmed",
+      "duty_women": "1% lower than men, on a home",
+      "registration_fee": "Not confirmed",
+      "note": "Concession from the 2021 budget speech. Base rates vary by area.",
+      "official_source": "https://maharashtra.gov.in/Site/Upload/Pdf/Budget-Speech-Part-I.pdf",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "state": "Uttar Pradesh",
+      "status": "Partly",
+      "duty_men": "Not confirmed",
+      "duty_women": "1% lower than men, up to Rs 1 crore",
+      "registration_fee": "Not confirmed",
+      "note": "Base rates not confirmed.",
+      "official_source": "https://igrsup.gov.in/igrsup/homePage/home_getStampExemptionGO.jsp",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "state": "Chhattisgarh",
+      "status": "Partly",
+      "duty_men": "Not confirmed",
+      "duty_women": "Not confirmed",
+      "registration_fee": "Women pay half the fee",
+      "note": "From the 2026-27 budget highlights.",
+      "official_source": "https://finance.cg.gov.in/budget_doc/2026-2027/key_Highlight/Key_Highlight-E.pdf",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "state": "Gujarat",
+      "status": "Partly",
+      "duty_men": "4.9%",
+      "duty_women": "4.9%",
+      "registration_fee": "1%",
+      "note": "A fee waiver for a sole woman buyer is widely applied; current order not opened.",
+      "official_source": "https://garvi.gujarat.gov.in/FrmStampDutyCalculation_New.aspx",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "state": "Madhya Pradesh",
+      "status": "Partly",
+      "duty_men": "5% + local duty + cess",
+      "duty_women": "5% + local duty + cess",
+      "registration_fee": "3%",
+      "note": "Official chart dated 1 January 2022. Confirm the current rate.",
+      "official_source": "https://www.mpigr.gov.in/assets/documents/Stamp_Duty_and_Registration_Fee_Chart.pdf",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "state": "Odisha",
+      "status": "Partly",
+      "duty_men": "5%",
+      "duty_women": "Not confirmed",
+      "registration_fee": "2%",
+      "note": "Women's remission not confirmed.",
+      "official_source": "https://www.igrodisha.gov.in/GovtFeeDtls.aspx",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "state": "Punjab",
+      "status": "Partly",
+      "duty_men": "5% + 1% cess + 1% PIDB fee",
+      "duty_women": "Not confirmed",
+      "registration_fee": "1% (max Rs 2 lakh)",
+      "note": "The official fee sheet shows no separate women's rate.",
+      "official_source": "https://revenue.punjab.gov.in/sites/default/files/Document%20wise%20Detail%20of%20Stamp%20Duty.pdf",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "state": "Telangana",
+      "status": "Partly",
+      "duty_men": "5.5% + transfer duty",
+      "duty_women": "Not confirmed",
+      "registration_fee": "0.5% (2% in gram panchayat areas)",
+      "note": "From the 2021 government order. Transfer duty rate not confirmed.",
+      "official_source": "https://registration.telangana.gov.in/GO_MSNo_59.htm",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "state": "Andaman & Nicobar Islands",
+      "status": "Not confirmed",
+      "duty_men": "Not confirmed",
+      "duty_women": "Not confirmed",
+      "registration_fee": "Not confirmed",
+      "note": "Use the official portal.",
+      "official_source": "https://onlineregistrationani.gov.in/",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "state": "Arunachal Pradesh",
+      "status": "Not confirmed",
+      "duty_men": "Not confirmed",
+      "duty_women": "Not confirmed",
+      "registration_fee": "Not confirmed",
+      "note": "Use the official portal.",
+      "official_source": "https://arunachalpradesh.gov.in/department/land-management/",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "state": "Assam",
+      "status": "Not confirmed",
+      "duty_men": "Not confirmed",
+      "duty_women": "Not confirmed",
+      "registration_fee": "Not confirmed",
+      "note": "Use the official portal.",
+      "official_source": "https://igr.assam.gov.in/",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "state": "Bihar",
+      "status": "Not confirmed",
+      "duty_men": "Not confirmed",
+      "duty_women": "Not confirmed",
+      "registration_fee": "Not confirmed",
+      "note": "Use the official portal.",
+      "official_source": "https://state.bihar.gov.in/registration/",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "state": "Chandigarh",
+      "status": "Not confirmed",
+      "duty_men": "Not confirmed",
+      "duty_women": "Not confirmed",
+      "registration_fee": "Not confirmed",
+      "note": "Use the official portal.",
+      "official_source": "https://chandigarh.gov.in/landproperty",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "state": "Dadra & Nagar Haveli and Daman & Diu",
+      "status": "Not confirmed",
+      "duty_men": "Not confirmed",
+      "duty_women": "Not confirmed",
+      "registration_fee": "Not confirmed",
+      "note": "Use the official portal.",
+      "official_source": "https://ngdrs.dnh.gov.in/",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "state": "Goa",
+      "status": "Not confirmed",
+      "duty_men": "Not confirmed",
+      "duty_women": "Not confirmed",
+      "registration_fee": "Not confirmed",
+      "note": "Use the official portal.",
+      "official_source": "https://registration.goa.gov.in/ngdrs/",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "state": "Haryana",
+      "status": "Not confirmed",
+      "duty_men": "Not confirmed",
+      "duty_women": "Not confirmed",
+      "registration_fee": "Not confirmed",
+      "note": "Use the official portal.",
+      "official_source": "https://jamabandi.nic.in/",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "state": "Himachal Pradesh",
+      "status": "Not confirmed",
+      "duty_men": "Not confirmed",
+      "duty_women": "Not confirmed",
+      "registration_fee": "Not confirmed",
+      "note": "Use the official portal.",
+      "official_source": "https://ngdrshp.gov.in/",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "state": "Jharkhand",
+      "status": "Not confirmed",
+      "duty_men": "Not confirmed",
+      "duty_women": "Not confirmed",
+      "registration_fee": "Not confirmed",
+      "note": "Use the official portal.",
+      "official_source": "https://jharnibandhan.gov.in/",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "state": "Ladakh",
+      "status": "Not confirmed",
+      "duty_men": "Not confirmed",
+      "duty_women": "Not confirmed",
+      "registration_fee": "Not confirmed",
+      "note": "Use the official portal.",
+      "official_source": "https://ladakh.gov.in/",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "state": "Lakshadweep",
+      "status": "Not confirmed",
+      "duty_men": "Not confirmed",
+      "duty_women": "Not confirmed",
+      "registration_fee": "Not confirmed",
+      "note": "Use the official portal.",
+      "official_source": "https://lakshadweep.gov.in/",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "state": "Manipur",
+      "status": "Not confirmed",
+      "duty_men": "Not confirmed",
+      "duty_women": "Not confirmed",
+      "registration_fee": "Not confirmed",
+      "note": "Use the official portal.",
+      "official_source": "https://louchapathap.nic.in/",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "state": "Meghalaya",
+      "status": "Not confirmed",
+      "duty_men": "Not confirmed",
+      "duty_women": "Not confirmed",
+      "registration_fee": "Not confirmed",
+      "note": "Use the official portal.",
+      "official_source": "https://ngdrs.meghalaya.gov.in/",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "state": "Mizoram",
+      "status": "Not confirmed",
+      "duty_men": "Not confirmed",
+      "duty_women": "Not confirmed",
+      "registration_fee": "Not confirmed",
+      "note": "Use the official portal.",
+      "official_source": "https://landrevenue.mizoram.gov.in/",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "state": "Nagaland",
+      "status": "Not confirmed",
+      "duty_men": "Not confirmed",
+      "duty_women": "Not confirmed",
+      "registration_fee": "Not confirmed",
+      "note": "Use the official portal.",
+      "official_source": "https://dlrs.nagaland.gov.in/",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "state": "Puducherry",
+      "status": "Not confirmed",
+      "duty_men": "Not confirmed",
+      "duty_women": "Not confirmed",
+      "registration_fee": "Not confirmed",
+      "note": "Use the official portal.",
+      "official_source": "https://igr.py.gov.in/",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "state": "Sikkim",
+      "status": "Not confirmed",
+      "duty_men": "Not confirmed",
+      "duty_women": "Not confirmed",
+      "registration_fee": "Not confirmed",
+      "note": "Use the official portal.",
+      "official_source": "https://registry.sikkim.gov.in/",
+      "reviewed_on": "2026-12-29"
+    },
+    {
+      "state": "Tripura",
+      "status": "Not confirmed",
+      "duty_men": "Not confirmed",
+      "duty_women": "Not confirmed",
+      "registration_fee": "Not confirmed",
+      "note": "Use the official portal.",
+      "official_source": "https://registration.tripura.gov.in/",
+      "reviewed_on": "2026-12-29"
+    }
+  ]
+}
